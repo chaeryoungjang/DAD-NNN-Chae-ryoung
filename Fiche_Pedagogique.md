@@ -77,6 +77,21 @@ Conception d'un outil web d'édition participative permettant à chaque utilisat
 ## Journal de bord
 *Ajoutez une entrée à chaque jour de cours, la plus récente en haut.*
 
+### 27/11/2026
+- **Ce que j'ai fait :** Approfondissement de l'architecture du site à partir de mes premiers croquis papier et réalisation de maquettes numériques détaillées pour chaque étape (notamment l'écran de sélection des textures avec panneau d'informations et l'interface du laboratoire de fusion). Retouche et normalisation de mes photographies de traces éphémères (recadrage en carré 800×800 px, nettoyage, déclinaisons noir et blanc et couleur). Structuration du contexte de mon projet pour générer une première base de code (HTML/CSS/JS) et intégration de mes propres textures afin de tester le rendu visuel de la page principale (Collection).
+- **Problèmes rencontrés :** Nécessité de bien structurer mes intentions avant d'utiliser l'IA pour le code, et besoin de maîtriser les bases techniques (variables, tableaux de données, CSS) pour pouvoir ajuster moi-même la mise en page et les réglages.
+- **Prochaine étape :** Comprendre et modifier les paramètres de base du code (données des traces dans `data.js`, grille et couleurs dans `style.css`) et préparer le bilan de mi-parcours (01/12).
+- **Captures / liens :**
+
+| <img src="img/screenshot_1.jpg" width="260" alt="Maquette numérique - Sélection"> | <img src="img/screenshot_2.jpg" width="260" alt="Maquette numérique - Laboratoire"> |
+| :---: | :---: |
+| *Fig. 1 — Maquette numérique : écran de sélection et panneau d'informations* | *Fig. 2 — Maquette numérique : interface du laboratoire de fusion* |
+
+| <img src="img/texture_01.jpg" width="200" alt="Texture retouchée #01"> | <img src="img/texture_09_nb2.jpg" width="200" alt="Texture retouchée #09"> |
+| :---: | :---: |
+| *Fig. 3 — Échantillon #01 : poussière (800×800 px, N&B)* | *Fig. 4 — Échantillon #09 : gouttes d'eau (800×800 px, N&B)* |
+
+
 ### 25/11/2026
 - **Ce que j'ai fait :** Réalisation des premiers croquis (maquettes) de l'interface en 3 étapes (*Sélection des textures*, *Fusion des textures*, *Archives communes*). Analyse des points à améliorer dans le parcours utilisateur (notamment le mode « aveugle » avant la fusion et le dosage des textures) et développement de maquettes numériques détaillées. Début de la collecte photographique de traces éphémères réelles (poussière, gouttes d'eau, auréoles, résidus).
 - **Problèmes rencontrés :** Nécessité de trouver le bon équilibre entre automatisation et contrôle manuel dans le laboratoire de fusion, et d'harmoniser le cadrage des premières photos collectées.
