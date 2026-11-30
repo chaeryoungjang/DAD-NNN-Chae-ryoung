@@ -77,6 +77,17 @@ Conception d'un outil web d'édition participative permettant à chaque utilisat
 ## Journal de bord
 *Ajoutez une entrée à chaque jour de cours, la plus récente en haut.*
 
+
+### 30/11/2026
+- **Ce que j'ai fait :** Passage du prototype statique à une version plus jouable. Intégration de 6 nouvelles séries de textures (N&B + couleur, 800×800 px) en remplacement des premières, et refonte de l'interface : palette réduite à quatre couleurs (bleu #0E36D6, gris #999B9C, noir #1A191E, blanc #F7FBFB), une seule famille typographique, collection en longues bandes N&B qui s'ouvrent en carré couleur au survol, avec une grille prévue pour 20 textures. Ajout d'une carte de chercheur à l'entrée du site (nom / pseudonyme) et d'un système de « gouttes » : chaque chercheur dispose de 3 fusions, chaque fusion en coûte une, et l'on regagne une goutte en soufflant (appui long) sur la fusion d'un autre chercheur dans le mur commun, ce qui retarde aussi l'évaporation de l'image. Ajout d'un grade (Stagiaire → Directeur) et de tampons à obtenir sur la carte. Correction de bugs (grille redessinée à chaque clic, cadre coupé dans l'archive). Relecture du code produit avec l'aide d'outils d'IA (Gemini, Claude) pour comprendre sa structure.
+- **Problèmes rencontrés :** Le site restait trop statique, j'ai donc cherché à y introduire certaines conventions du jeu vidéo (vies, grades, tampons) appliquées à l'univers du laboratoire. Autre difficulté : mes photos sont de faible résolution, d'où le choix d'un affichage en bandes puis en carré limité en taille. Enfin, l'archive et les gouttes sont pour l'instant stockées dans le navigateur (localStorage) : le « mur commun » n'est pas encore réellement partagé entre visiteurs.
+- **Prochaine étape :** Compléter les informations des textures dans `data.js` (lieu, geste, durée), photographier les 20 textures, et tester un stockage partagé (Firebase/Supabase) pour que l'archive soit commune.
+- **Captures / liens :**
+
+| <img src="img/v5_collection.jpg" width="260" alt="Collection en bandes"> | <img src="img/v8_carte.png" width="260" alt="Carte de chercheur"> |
+| :---: | :---: |
+| *Fig. 1 — Collection : bandes N&B, carré couleur au survol* | *Fig. 2 — Carte de chercheur : 3 gouttes, grade et tampons* |
+
 ### 27/11/2026
 - **Ce que j'ai fait :** Approfondissement de l'architecture du site à partir de mes premiers croquis papier et réalisation de maquettes numériques détaillées pour chaque étape (notamment l'écran de sélection des textures avec panneau d'informations et l'interface du laboratoire de fusion). Retouche et normalisation de mes photographies de traces éphémères (recadrage en carré 800×800 px, nettoyage, déclinaisons noir et blanc et couleur). Structuration du contexte de mon projet pour générer une première base de code (HTML/CSS/JS) et intégration de mes propres textures afin de tester le rendu visuel de la page principale (Collection).
 - **Problèmes rencontrés :** Nécessité de bien structurer mes intentions avant d'utiliser l'IA pour le code, et besoin de maîtriser les bases techniques (variables, tableaux de données, CSS) pour pouvoir ajuster moi-même la mise en page et les réglages.
