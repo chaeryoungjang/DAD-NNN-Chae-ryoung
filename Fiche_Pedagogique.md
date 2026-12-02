@@ -14,11 +14,11 @@
 Étudiante en 3ème année en Design et Arts Numériques (DAD), je m'intéresse aux croisements entre le design graphique, la typographie et les outils numériques interactifs. À court terme, mon objectif est de développer des systèmes visuels et sonores génératifs autour de la notion de « trace », qui serviront également de base de recherche pour mon projet de diplôme (DNA). À plus long terme, je souhaite approfondir cette pratique hybride mêlant édition, code créatif et installation.
 
 ### Compétences
-- **CODE CRÉATIF :** Bases en HTML, CSS et JavaScript. Je souhaite approfondir la programmation générative (p5.js) ainsi que la synthèse sonore sur le web.
+- **CODE CRÉATIF :** J'ai de l'expérience en HTML et CSS. En revanche, j'ai peu d'expérience en programmation générative et en JavaScript : ces langages me sont encore peu familiers et me posent des difficultés.
 - **GIT ET VERSIONING :** Découverte de GitHub dans le cadre de ce cours pour structurer et documenter quotidiennement l'avancement de mes recherches.
 - **INTERACTIVITÉ ET RENDU TEMPS RÉEL :** Premières expériences d'interactions simples, mais j'ai encore besoin de pratiquer le rendu et la génération en temps réel (visuel et sonore).
-- **INSTALLATION ET MISE EN ESPACE :** Expérience dans la mise en espace graphique et éditoriale ; je souhaite explorer comment matérialiser un dispositif web dans un espace physique d'exposition.
-- **PRÉSENTATION ET ARGUMENTATION :** Capabilité à structurer mes recherches et références, avec l'objectif de gagner en aisance à l'oral lors des échanges et questions spontanées.
+- **INSTALLATION ET MISE EN ESPACE :** Expérience dans la mise en espace graphique et éditoriale (organisation d'imprimés et d'éditions dans l'espace d'exposition) ; je souhaite explorer comment matérialiser un dispositif web dans un espace physique d'exposition.
+- **PRÉSENTATION ET ARGUMENTATION :** J'essaie de structurer mes recherches et références. Comme je suis moins à l'aise dans les échanges spontanés et les questions improvisées, mon objectif est de gagner en aisance à l'oral.
 
 ---
 
@@ -28,20 +28,21 @@
 
 #### Sujet du projet
 - **Titre du projet :** Trace Synthesizer
-- **Description du projet (environ 150 mots) :** Ce projet interroge la distinction entre l’*usure* (altération lente et durable) et la *trace* (apparition légère, éphémère et destinée à disparaître : buée, empreinte dans la poussière, trace humide, auréole). À partir d'une collecte photographique de ces traces éphémères du quotidien, je conçois un site web d'édition participative. L'utilisateur sélectionne 2 ou 3 textures et les fusionne en temps réel via différents modes (contraste, tissage slit-scan, déformation par données lumineuses) tout en générant des sons (bruits, ondes) liés aux contrastes de l'image. Lors de la sauvegarde, l'image créée rejoint une archive commune où elle s'efface progressivement avec le temps, comme une trace physique. Toutefois, sa « recette » (combinaison et réglages) demeure enregistrée, permettant aux visiteurs suivants de rejouer et modifier les créations des autres.
+- **Description du projet (environ 150 mots) :** Ce projet interroge la distinction entre l’*usure* (altération lente et durable) et la *trace* (apparition légère, éphémère et destinée à disparaître : buée, empreinte dans la poussière, trace humide, auréole). À partir d'une collecte photographique de ces traces éphémères du quotidien, je conçois un site web d'édition participative. L'utilisateur sélectionne 2 ou 3 textures et les fusionne en temps réel via différents modes (contraste, tissage, déformation selon la luminosité) tout en générant des sons liés aux caractéristiques de l'image. Lors de la sauvegarde, l'image créée rejoint une archive commune où elle s'efface progressivement avec le temps, comme une trace physique. Toutefois, sa « formule » (combinaison et réglages) demeure enregistrée, permettant aux visiteurs suivants de rejouer et modifier les créations des autres.
 
 #### Thématiques de recherche
 - **Thématiques que vous souhaitez explorer :** La trace éphémère comme matière graphique et sonore ; la mémoire numérique, l'effacement et l'édition participative sur le web.
-- **Pourquoi cette thématique vous intéresse-t-elle ? (environ 100 mots) :** Je m'intéresse à la fragilité des traces quotidiennes qui n'existent que par la photographie avant de s'évaporer ou d'être effacées. Plutôt que de considérer le web comme une galerie figée où tout s'accumule indéfiniment, je souhaite l'aborder comme un milieu vivant soumis au temps : un espace d'édition ouverte où les images créées s'estompent, mais où les gestes et réglages des utilisateurs se transmettent et se réactivent collectivement.
+- **Pourquoi cette thématique vous intéresse-t-elle ? (environ 100 mots) :** Je m'intéresse à la fragilité des traces quotidiennes qui n'existent que par la photographie avant de s'évaporer ou d'être effacées. Plutôt que de considérer le web comme une galerie figée où tout s'accumule indéfiniment, je souhaite l'aborder comme un milieu vivant soumis au temps : un espace d'édition ouverte où les images créées s'estompent, mais où les gestes et réglages des utilisateurs (la formule) se transmettent et se réactivent collectivement.
 
 #### Outils et techniques
-- **Outils que vous comptez utiliser (logiciels, langages de programmation, etc.) :** HTML/CSS, JavaScript, p5.js (et p5.sound / Web Audio API), GitHub, base de données légère (ou localStorage) pour l'archivage des recettes.
-- **Techniques spécifiques que vous souhaitez maîtriser ou expérimenter :** Fusion et manipulation d'images par pixels (`pixels[]`, slit-scan, displacement mapping), synthèse sonore interactive selon les valeurs lumineuses, gestion temporelle de l'opacité et sauvegarde de paramètres au format JSON.
+- **Outils que vous comptez utiliser (logiciels, langages de programmation, etc.) :** HTML/CSS, JavaScript (Canvas API, Web Audio API), Python (script de conversion d'images), GitHub, stockage local (`localStorage`) et base de données légère (Supabase) pour l'archivage des formules.
+- **Techniques spécifiques que vous souhaitez maîtriser ou expérimenter :** Superposition et déformation simples de plusieurs images selon des pourcentages, variation du son selon la luminosité et la rugosité de l'image, diminution progressive de l'opacité dans le temps (évaporation), et sauvegarde/rechargement des réglages d'une formule.
 
 #### Références artistiques
-- **Argumentaire expliquant la pertinence de votre projet (environ 150 mots) :** Dans la vie réelle, une trace éphémère disparaît avec le temps et ne peut être reproduite à l'identique. Le médium web permet ici d'inventer une mécanique propre : si le résultat visuel s'évapore progressivement dans l'archive commune, le code conserve la mémoire de sa fabrication (la recette). En réactivant la recette d'un autre visiteur, l'utilisateur génère une nouvelle itération qui n'est plus l'original, mais une réinterprétation collective. Ce système répond directement à l'enjeu de l'édition participative : chacun devient co-éditeur d'une matière visuelle et sonore en perpétuelle transformation, reliant l'observation sensible du quotidien à la logique algorithmique du réseau.
+- **Argumentaire expliquant la pertinence de votre projet (environ 150 mots) :** Dans la vie réelle, une trace éphémère disparaît avec le temps et ne peut être reproduite à l'identique. Le médium web permet ici d'inventer une mécanique propre : si le résultat visuel s'évapore progressivement dans l'archive commune, le code conserve la mémoire de sa fabrication (la formule). En réactivant la formule d'un autre visiteur, l'utilisateur génère une nouvelle itération qui n'est plus l'original, mais une réinterprétation collective. Ce système répond directement à l'enjeu de l'édition participative : chacun devient co-éditeur d'une matière visuelle et sonore en perpétuelle transformation, reliant l'observation sensible du quotidien à la logique algorithmique du réseau.
 - **Références artistiques qui inspirent votre travail (livres, artistes, œuvres, etc.) :** 
   - *Références théoriques :* Walter Benjamin (*Paris, capitale du XIXe siècle*, distinction entre *trace* et *aura*) ; Georges Didi-Huberman (*La Ressemblance par contact*, sur l'empreinte et le geste).
+  - *Références de règles et d'observation :* Sol LeWitt (*Wall Drawings*, à partir de 1968), pour l'idée comme « machine qui fait l'art » et des instructions exécutées par d'autres, en lien avec ma formule rejouable ou modifiable ; Karl Blossfeldt (*Urformen der Kunst*, 1928/1929), pour l'observation rapprochée de petites surfaces (jusqu'à un grossissement de 30×) comme outil d'étude pour les élèves, tout en notant que dans mon projet la cohérence vient surtout des règles de l'outil plutôt que d'une prise de vue uniforme.
   - *Références visuelles et plastiques :* Man Ray et Marcel Duchamp, *Élevage de poussière* (1920), pour la captation photographique d'une matière fragile et destinée à être effacée ; Richard Long, *A Line Made by Walking* (1967), où la photographie est l'unique archive d'un passage éphémère ; Francis Alÿs, *Paradox of Praxis 1* (1997), sur l'enregistrement d'une action qui s'efface.
   - *Références web et participatives :* Martine Neddam, *Mouchette*, pour l'implication active du visiteur comme co-auteur ; *r/place* (Reddit), pour la logique de mur commun en constante réécriture.
 
@@ -53,40 +54,59 @@
 // Sujet choisi, membres du groupe, date de passage et lien vers votre présentation :
 
 ### Accrochage de rendu
-Mise en place d'un poste interactif (ordinateur et casque audio) permettant aux visiteurs de manipuler directement le site web en temps réel (sélection des traces, mixage visuel et sonore, archivage). À côté de l'écran, une sélection de résultats générés dans l'archive commune sera imprimée sous forme d'affiches / fiches éditoriales et accrochée au mur, accompagnée de leurs recettes respectives pour matérialiser le passage du numérique à l'édition papier.
+Mise en place d'un ordinateur portable permettant aux visiteurs de manipuler directement le site web en temps réel (sélection des traces, mixage visuel et sonore, archivage). À côté de l'écran, une sélection de résultats générés dans l'archive commune sera imprimée sous forme d'affiches / éditions et accrochée ou posée, accompagnée de leurs formules respectives pour matérialiser le passage du numérique à l'édition papier.
 
 ### Contribution au logiciel
-Conception d'un outil web d'édition participative permettant à chaque utilisateur de combiner des textures photographiques, d'expérimenter des algorithmes de fusion en temps réel et de partager ses paramètres de création (recettes JSON) pour que d'autres puissent les prolonger.
+Conception d'un outil web d'édition participative permettant à chaque utilisateur de combiner des textures photographiques, d'expérimenter des algorithmes de fusion en temps réel et de partager ses paramètres de création (formules JSON) pour que d'autres puissent les prolonger.
 
 ---
 
 ## Planification
 
 ### Planning de travail
-- **Étape 1 (23/11 - 27/11) :** Collecte photographique de traces éphémères (buée, poussière, traces humides, etc.), normalisation des images, réalisation des croquis d'interface (3 écrans) et prototypage de base sur p5.js.
-- **Étape 2 (30/11 - 04/12) :** Bilan de mi-parcours (01/12), développement des modes de fusion (contraste, slit-scan, mapping), intégration de la synthèse sonore et du système de sauvegarde/rechargement des recettes.
+- **Étape 1 (23/11 - 27/11) :** Collecte photographique de traces éphémères (buée, poussière, traces humides, etc.), normalisation des images, réalisation des croquis d'interface (3 écrans) et premiers tests de prototype.
+- **Étape 2 (30/11 - 04/12) :** Bilan de mi-parcours (01/12), développement des modes de fusion (différence, tissage, mapping), intégration de la synthèse sonore et du système de sauvegarde/rechargement des formules.
 - **Étape 3 (07/12 - 11/12) :** Implémentation de l'effacement progressif dans l'archive, test écrit de code (10/12), impression des affiches issues de l'archive et installation pour l'accrochage final (11/12).
 
 ---
 
 ## Commentaires et questions
-// Avez-vous des questions ou des préoccupations à propos du cours ou de vos projets ? :
+- Quelle forme finale privilégier pour le 11/12 : un poste interactif avec des affiches et des fiches de formules, ou une autre forme ?
+- Modération : les visiteurs ne peuvent pas ajouter de photos (corpus fermé), mais ils écrivent un nom et un titre. Faut-il valider les fusions avant publication, ou limiter la longueur et supprimer a posteriori ?
+- Une base en ligne gratuite (Supabase) est-elle acceptable pour le mur commun ?
 
 ---
 
 ## Journal de bord
 *Ajoutez une entrée à chaque jour de cours, la plus récente en haut.*
 
+### 01/12/2026
+- **Ce que j'ai fait :** Bilan de mi-parcours avec l'enseignant, puis journée consacrée aux références.
+  - *Retours :* l'outil fonctionne et les résultats visuels sont intéressants ; la question n'est plus technique mais celle du sens (où est la valeur du projet quand le code est facile à produire avec l'IA, quelle forme finale, qui peut publier, quel vocabulaire, quelles références).
+  - *Vocabulaire :* « recette » devient **formule** (« recette » évoque la cuisine ; la formule contient des proportions et des réglages, comme dans un laboratoire).
+  - *Références retenues :* **Sol LeWitt** (*Wall Drawings*, à partir de 1968 : l'idée est « une machine qui fait l'art », des instructions exécutées par d'autres, comme ma formule qu'un autre visiteur rejoue ou modifie), **Karl Blossfeldt** (*Urformen der Kunst*, 1928/1929 : gros plans de petites formes jusqu'à 30×, outil d'étude pour des étudiants, comme mon laboratoire qui permet d'explorer des textures en les combinant) et **Man Ray & Marcel Duchamp** (*Élevage de poussière*, 1920 : captation d'une matière fragile destinée à disparaître).
+  - *Site :* retrait de la mécanique du souffle, suppression de la limite de trois fusions, mot « formule » dans l'interface.
+- **Problèmes rencontrés :** Écarter certaines pistes a aidé à préciser mon propos : mes prises de vue et retouches varient d'une photo à l'autre (la cohérence vient donc surtout des règles de l'outil, 800×800 px et modes de fusion), et Warburg est centré sur l'agencement des images alors que mon projet porte sur la fusion, l'évaporation et la conservation de la formule. Une image numérique ne s'effaçant pas d'elle-même, j'ai choisi d'en programmer la disparition progressive. Enfin, le code de partage est écrit et testé en local, mais tant que la base en ligne n'est pas créée, le mur commun reste stocké dans le navigateur.
+- **Prochaine étape :** Compléter les fiches des textures (lieu, geste, durée, retouche) ; limiter la longueur des noms et titres et prévoir la suppression d'une fusion (modération) ; mettre l'archive en ligne avec Supabase ; rédiger une déclaration d'intention ; écrire moi-même une petite fonction avant le test écrit du 10/12.
+- **Captures / liens :**
+
+| <img src="img/SolLewitt.jpg" width="240" alt="Sol LeWitt"> | <img src="img/KarlBlossfeldt.jpg" width="240" alt="Karl Blossfeldt"> | <img src="img/ManRay_MarcelDuchamp.jpg" width="240" alt="Élevage de poussière"> |
+| :---: | :---: | :---: |
+| *Sol LeWitt* | *Karl Blossfeldt* | *Man Ray & Marcel Duchamp* |
+
+| <img src="img/screenshot_collection.jpg" width="220" alt="Capture collection"> | <img src="img/screenshot_laboratoire.jpg" width="220" alt="Capture laboratoire"> | <img src="img/screenshot_labo.jpg" width="220" alt="Capture vue fusion"> | <img src="img/screenshot_mur.jpg" width="220" alt="Capture sélection"> |
+| :---: | :---: | :---: | :---: |
+| *État du site : mur commun / collection* | *État du site : laboratoire* | *État du site : résultat de fusion* | *État du site : sélection* |
 
 ### 30/11/2026
 - **Ce que j'ai fait :** Passage du prototype statique à une version plus jouable. Intégration de 6 nouvelles séries de textures (N&B + couleur, 800×800 px) en remplacement des premières, et refonte de l'interface : palette réduite à quatre couleurs (bleu #0E36D6, gris #999B9C, noir #1A191E, blanc #F7FBFB), une seule famille typographique, collection en longues bandes N&B qui s'ouvrent en carré couleur au survol, avec une grille prévue pour 20 textures. Ajout d'une carte de chercheur à l'entrée du site (nom / pseudonyme) et d'un système de « gouttes » : chaque chercheur dispose de 3 fusions, chaque fusion en coûte une, et l'on regagne une goutte en soufflant (appui long) sur la fusion d'un autre chercheur dans le mur commun, ce qui retarde aussi l'évaporation de l'image. Ajout d'un grade (Stagiaire → Directeur) et de tampons à obtenir sur la carte. Correction de bugs (grille redessinée à chaque clic, cadre coupé dans l'archive). Relecture du code produit avec l'aide d'outils d'IA (Gemini, Claude) pour comprendre sa structure.
-- **Problèmes rencontrés :** Le site restait trop statique, j'ai donc cherché à y introduire certaines conventions du jeu vidéo (vies, grades, tampons) appliquées à l'univers du laboratoire. Autre difficulté : mes photos sont de faible résolution, d'où le choix d'un affichage en bandes puis en carré limité en taille. Enfin, l'archive et les gouttes sont pour l'instant stockées dans le navigateur (localStorage) : le « mur commun » n'est pas encore réellement partagé entre visiteurs.
+- **Problèmes rencontrés :** Le site restait trop statique, j'ai donc cherché à y introduire certaines conventions du jeu vidéo (vies, grades, tampons) appliquées à l'univers du laboratoire, en m'inspirant de l'approche très codifiée et minimale de Pippin Barr. Autre difficulté : mes photos sont de faible résolution, d'où le choix d'un affichage en bandes puis en carré limité en taille. Enfin, l'archive et les gouttes sont pour l'instant stockées dans le navigateur (localStorage) : le « mur commun » n'est pas encore réellement partagé entre visiteurs.
 - **Prochaine étape :** Compléter les informations des textures dans `data.js` (lieu, geste, durée), photographier les 20 textures, et tester un stockage partagé (Firebase/Supabase) pour que l'archive soit commune.
 - **Captures / liens :**
 
 | <img src="img/v5_collection.jpg" width="260" alt="Collection en bandes"> | <img src="img/v8_carte.png" width="260" alt="Carte de chercheur"> |
 | :---: | :---: |
-| *Fig. 1 — Collection : bandes N&B, carré couleur au survol* | *Fig. 2 — Carte de chercheur : 3 gouttes, grade et tampons* |
+| *Collection : bandes N&B, carré couleur au survol* | *Carte de chercheur : 3 gouttes, grade et tampons* |
 
 ### 27/11/2026
 - **Ce que j'ai fait :** Approfondissement de l'architecture du site à partir de mes premiers croquis papier et réalisation de maquettes numériques détaillées pour chaque étape (notamment l'écran de sélection des textures avec panneau d'informations et l'interface du laboratoire de fusion). Retouche et normalisation de mes photographies de traces éphémères (recadrage en carré 800×800 px, nettoyage, déclinaisons noir et blanc et couleur). Structuration du contexte de mon projet pour générer une première base de code (HTML/CSS/JS) et intégration de mes propres textures afin de tester le rendu visuel de la page principale (Collection).
@@ -96,12 +116,11 @@ Conception d'un outil web d'édition participative permettant à chaque utilisat
 
 | <img src="img/screenshot_1.jpg" width="260" alt="Maquette numérique - Sélection"> | <img src="img/screenshot_2.jpg" width="260" alt="Maquette numérique - Laboratoire"> |
 | :---: | :---: |
-| *Fig. 1 — Maquette numérique : écran de sélection et panneau d'informations* | *Fig. 2 — Maquette numérique : interface du laboratoire de fusion* |
+| *Maquette numérique : écran de sélection et panneau d'informations* | *Maquette numérique : interface du laboratoire de fusion* |
 
-| <img src="img/texture_01.jpg" width="200" alt="Texture retouchée #01"> | <img src="img/texture_09_nb2.jpg" width="200" alt="Texture retouchée #09"> |
-| :---: | :---: |
-| *Fig. 3 — Échantillon #01 : poussière (800×800 px, N&B)* | *Fig. 4 — Échantillon #09 : gouttes d'eau (800×800 px, N&B)* |
-
+| <img src="img/texture_01.jpg" width="180" alt="Texture #01"> | <img src="img/texture_01_color.jpg" width="180" alt="Texture #01 couleur"> | <img src="img/texture_09_nb2.jpg" width="180" alt="Texture #09 N&B"> | <img src="img/texture_09_nb2_color.jpg" width="180" alt="Texture #09 couleur"> |
+| :---: | :---: | :---: | :---: |
+| *#01 N&B* | *#01 couleur* | *#09 N&B* | *#09 couleur* |
 
 ### 25/11/2026
 - **Ce que j'ai fait :** Réalisation des premiers croquis (maquettes) de l'interface en 3 étapes (*Sélection des textures*, *Fusion des textures*, *Archives communes*). Analyse des points à améliorer dans le parcours utilisateur (notamment le mode « aveugle » avant la fusion et le dosage des textures) et développement de maquettes numériques détaillées. Début de la collecte photographique de traces éphémères réelles (poussière, gouttes d'eau, auréoles, résidus).
@@ -110,8 +129,10 @@ Conception d'un outil web d'édition participative permettant à chaque utilisat
 - **Captures / liens :**
 
 <p>
-  <img src="img/note_5.jpg" width="250" alt="Croquis d'interface">
-  <img src="img/texture_06.jpg" width="250" alt="Première collecte de textures">
+  <img src="img/note_5.jpg" width="220" alt="Croquis d'interface">
+  <img src="img/texture_06.jpg" width="220" alt="Texture 06">
+  <img src="img/texture_02_color.jpg" width="220" alt="Texture 02 couleur">
+  <img src="img/texture_10_color.jpg" width="220" alt="Texture 10 couleur">
 </p>
 
 ### 24/11/2026
