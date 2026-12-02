@@ -130,8 +130,7 @@ Conception d'un outil web d'édition participative permettant à chaque utilisat
 - **Captures / liens :**
 
 <p>
-  <img src="img/note_5.jpg" width="220" alt="Croquis d'interface">
-  <img src="img/texture_06.jpg" width="220" alt="Texture 06">
+  <img src="img/note5.png" width="220" alt="Croquis d'interface">
   <img src="img/texture_02_color.jpg" width="220" alt="Texture 02 couleur">
   <img src="img/texture_10_color.jpg" width="220" alt="Texture 10 couleur">
 </p>
@@ -143,10 +142,10 @@ Conception d'un outil web d'édition participative permettant à chaque utilisat
 - **Captures / liens :**
 
 <p>
-  <img src="img/note_1.jpg" width="200" alt="Note de recherche 1">
-  <img src="img/note_2.jpg" width="200" alt="Note de recherche 2">
-  <img src="img/note_3.jpg" width="200" alt="Note de recherche 3">
-  <img src="img/note_4.jpg" width="200" alt="Note de recherche 4">
+  <img src="img/note1.png" width="200" alt="Note de recherche 1">
+  <img src="img/note2.png" width="200" alt="Note de recherche 2">
+  <img src="img/note3.png" width="200" alt="Note de recherche 3">
+  <img src="img/note4.png" width="200" alt="Note de recherche 4">
 </p>
 
 ### 23/11/2026
