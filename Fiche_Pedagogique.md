@@ -131,6 +131,7 @@ Conception d'un outil web d'édition participative permettant à chaque utilisat
   <img src="img/note5.png" width="220" alt="Croquis d'interface">
   <img src="img/texture_02_color.jpg" width="220" alt="Texture 02 couleur">
   <img src="img/texture_10_color.jpg" width="220" alt="Texture 10 couleur">
+   <img src="img/texture_10.jpg" width="220" alt="Texture 10 couleur">
 </p>
 
 ### 24/11/2026

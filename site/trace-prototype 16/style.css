@@ -1,0 +1,481 @@
+/* ============================================================
+   style.css — laboratoire étrange.
+   Papier millimétré froid, encre noire, un jaune acide pour ce qui est "actif",
+   un orange d'alerte pour la base. Tout en chasse fixe, tout aligné sur une grille,
+   avec quelques détails volontairement bizarres (négatif au survol, chiffres inversés,
+   ticker, horloge). Pensé pour un écran de bureau 16:10.
+   ============================================================ */
+
+:root {
+  /* couleur principale : papier + encre.  couleur vive : le bleu. Rien d'autre. */
+  --papier: #F7FBFB;        /* blanc */
+  --fond-scene: #ECF0F0;
+  --encre: #1A191E;         /* noir */
+  --muet: #727475;          /* gris foncé pour les petits textes (le #999B9C sert aux traits et aux détails) */
+  --gris: #999B9C;
+  --trait: #D2D5D5;
+  --acide: #0E36D6;         /* bleu : la seule couleur vive */
+  --alerte: #1A191E;
+  --grille: transparent;
+  /* UNE seule famille de caractères pour tout le site (plus de changement de police) */
+  --mono: "Helvetica Neue", Helvetica, Arial, system-ui, sans-serif;
+  --titre: "Helvetica Neue", Helvetica, Arial, system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+html, body { height: 100%; margin: 0; }
+body {
+  background: var(--papier);
+  color: var(--encre);
+  font: 12px/1.45 var(--mono);
+  display: flex;
+  flex-direction: column;
+  min-width: 960px;
+}
+
+/* papier millimétré */
+.zone, .scene {
+  background-image:
+    linear-gradient(var(--grille) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grille) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* ---------- en-tête ---------- */
+.nav {
+  flex: none; height: 54px; display: flex; align-items: center; justify-content: space-between; gap: 20px;
+  padding: 0 20px; border-bottom: 1px solid var(--encre); background: var(--papier);
+}
+.marque { display: flex; align-items: baseline; gap: 14px; }
+.logo { font: 500 30px/1 var(--titre); letter-spacing: -1px; text-transform: uppercase; }
+.sous { color: var(--muet); font-size: 11px; text-transform: uppercase; letter-spacing: .08em; }
+.nav nav { display: flex; gap: 6px; margin-left: auto; }
+.nav nav button {
+  background: none; border: 1px solid transparent; padding: 5px 10px; font: 11px var(--mono); color: var(--encre);
+  cursor: pointer; text-transform: uppercase; letter-spacing: .08em;
+}
+.nav nav button i { font-style: normal; color: var(--muet); margin-right: 4px; }
+.nav nav button:hover { border-color: var(--encre); }
+.nav nav button.actif { background: var(--encre); color: var(--papier); }
+.nav nav button.actif i { color: var(--papier); }
+.horloge { font-size: 11px; color: var(--muet); min-width: 150px; text-align: right; letter-spacing: .05em; }
+
+/* bande défilante */
+.bande { flex: none; overflow: hidden; background: var(--encre); color: var(--papier); height: 20px; white-space: nowrap; }
+.bande span {
+  display: inline-block; padding-left: 0; line-height: 20px; font-size: 10px; text-transform: uppercase; letter-spacing: .18em;
+  animation: defile 60s linear infinite;
+}
+@keyframes defile { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .bande span { animation: none; } }
+
+main { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+.vue { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+.entete {
+  flex: none; display: flex; justify-content: space-between; align-items: center; gap: 14px;
+  padding: 12px 20px; border-bottom: 1px solid var(--encre); background: var(--papier);
+}
+.entete b { font: 500 19px/1 var(--titre); text-transform: uppercase; letter-spacing: -.3px; }
+.zone { flex: 1; min-height: 0; display: flex; }
+.muet { color: var(--muet); }
+.petit { font-size: 10px; letter-spacing: .04em; }
+.mono { font-family: var(--mono); font-size: 11px; }
+
+/* ---------- boutons ---------- */
+.btn, .puce {
+  font: 11px var(--mono); color: var(--encre); background: var(--papier);
+  border: 1px solid var(--encre); border-radius: 0; padding: 9px 12px; cursor: pointer;
+  text-transform: uppercase; letter-spacing: .07em;
+}
+.btn { box-shadow: none; transition: transform .08s, box-shadow .08s, background .08s; }
+.btn:hover { box-shadow: none; background: var(--acide); color: var(--papier); }
+.btn:active { transform: translateY(1px); }
+.btn.plein { background: var(--encre); color: var(--papier); }
+.btn.plein:hover { background: var(--acide); color: var(--papier); }
+.btn.pointille { border-style: dashed; box-shadow: none; }
+.btn:disabled { opacity: .4; cursor: not-allowed; box-shadow: none; border-style: dashed; transform: none; background: var(--papier); color: var(--encre); }
+.puce { padding: 3px 8px; font-size: 10px; color: var(--encre); }
+.puce:hover { background: var(--acide); color: var(--papier); }
+.puce.actif { background: var(--encre); color: var(--papier); }
+.lien { background: none; border: 0; color: var(--muet); cursor: pointer; font: 11px var(--mono); text-transform: uppercase; }
+.lien:hover { color: var(--encre); text-decoration: underline; }
+
+/* ---------- grilles ---------- */
+.grille {
+  flex: 1; min-width: 0; overflow-y: auto; padding: 22px 24px 24px;
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 26px 22px; align-content: start;
+}
+.grille.serree { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 20px 14px; }
+
+.tuile {
+  position: relative; padding: 0; border: 0; background: transparent; cursor: pointer; text-align: left; display: block;
+  font: inherit; color: inherit;
+}
+.tuile img { width: 100%; aspect-ratio: 1; object-fit: cover; display: block; border: 1px solid var(--encre); background: var(--fond-scene); }
+.tuile:hover img { filter: invert(1) contrast(1.15); }                /* négatif au survol */
+.tuile .leg { display: block; margin-top: 5px; font-size: 10px; text-transform: uppercase; letter-spacing: .05em; color: var(--muet); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.tuile .num { position: absolute; left: 0; top: 0; font: 11px var(--mono); background: var(--encre); color: var(--papier); padding: 1px 6px; }
+.tuile.choisie img { outline: 2px solid var(--encre); outline-offset: 4px; }
+.tuile.dans-labo img { outline: 3px solid var(--acide); outline-offset: 0; box-shadow: none; }
+.tuile.dans-labo::after {
+  content: "● dans le labo"; position: absolute; left: 0; right: 0; top: calc(100% - 20px - 20px);
+  background: var(--acide); color: var(--papier); font-size: 10px; text-transform: uppercase; letter-spacing: .06em; padding: 2px 6px; border: 1px solid var(--encre);
+}
+.tuile.nouveau img { outline: 3px solid var(--alerte); outline-offset: 3px; }
+.badge { position: absolute; right: 0; top: 0; font-size: 10px; background: var(--alerte); color: var(--papier); padding: 1px 6px; text-transform: uppercase; }
+.tuile .remix { position: absolute; right: 0; top: 0; font: 11px var(--mono); background: var(--acide); color: var(--papier); padding: 1px 6px; }
+.tuile .badge + .remix, .tuile .remix + .badge { top: 20px; }
+
+/* ---------- panneaux latéraux ---------- */
+.panneau {
+  flex: none; width: 270px; border-left: 1px solid var(--encre); background: var(--papier);
+  padding: 16px; display: flex; flex-direction: column; gap: 12px; overflow-y: auto;
+}
+.panneau.large { width: 310px; }
+.panneau img.grande { width: 100%; aspect-ratio: 1; object-fit: cover; border: 1px solid var(--encre); }
+.titre-panneau { font: 500 19px/1.1 var(--titre); text-transform: uppercase; letter-spacing: -.3px; }
+.ligne-info { display: flex; justify-content: space-between; gap: 10px; padding: 4px 0; border-bottom: 1px dotted var(--encre); }
+.ligne-info span:first-child { color: var(--muet); text-transform: uppercase; font-size: 10px; letter-spacing: .06em; padding-top: 1px; }
+.ligne-info .aCompleter { color: var(--alerte); }
+.etiquette { color: var(--muet); margin-bottom: 4px; text-transform: uppercase; font-size: 10px; letter-spacing: .08em; }
+
+/* ---------- barre du bas : "Dans le labo" ---------- */
+.barre {
+  flex: none; display: flex; justify-content: space-between; align-items: center;
+  padding: 12px 20px; border-top: 1px solid var(--encre); background: var(--papier); gap: 18px;
+}
+.plateau { display: flex; align-items: center; gap: 16px; }
+.titre-plateau { display: flex; flex-direction: column; text-transform: uppercase; letter-spacing: .08em; font-size: 11px; }
+.titre-plateau b { font: 500 34px/1 var(--titre); letter-spacing: -1px; }
+.plateau #plateau { display: flex; gap: 12px; }
+.case {
+  position: relative; width: 104px; height: 104px; padding: 0; background: var(--fond-scene) center/cover; border: 1px dashed var(--encre);
+  cursor: default; font: inherit; overflow: hidden;
+}
+.case .vide { font: 300 34px/1 var(--titre); color: var(--muet); }
+.case.pleine { border: 1px solid var(--encre); box-shadow: none; cursor: pointer; }
+.case .cap {
+  position: absolute; left: 0; right: 0; bottom: 0; background: var(--encre); color: var(--papier);
+  font-size: 10px; padding: 2px 5px; text-align: left; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; text-transform: uppercase;
+}
+.case .retirer {
+  position: absolute; inset: 0; display: none; align-items: center; justify-content: center;
+  background: var(--acide); color: var(--papier); font-size: 10px; text-transform: uppercase; letter-spacing: .08em;
+}
+.case.pleine:hover .retirer { display: flex; }
+
+/* ---------- laboratoire ---------- */
+.bandeau {
+  flex: none; background: var(--alerte); color: var(--papier); padding: 6px 20px; font-size: 11px;
+  text-transform: uppercase; letter-spacing: .06em; border-bottom: 1px solid var(--encre);
+}
+.scene { flex: 1; min-width: 0; display: flex; align-items: center; justify-content: center; position: relative; padding: 18px 18px 18px 40px; }
+.pile { width: 100%; height: 100%; min-height: 0; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 12px; }
+.pile canvas { flex: 1; min-height: 0; max-width: 100%; aspect-ratio: 1000 / 680; display: block; }
+.legende-scene { position: absolute; left: 40px; bottom: 10px; color: var(--muet); font-size: 10px; text-transform: uppercase; letter-spacing: .1em; }
+#vue-labo[data-phase="reglage"] .scene::before {
+  content: "échantillon · dosage"; position: absolute; left: 12px; top: 18px; writing-mode: vertical-rl;
+  font-size: 10px; letter-spacing: .24em; text-transform: uppercase; color: var(--muet);
+}
+
+.groupe { display: flex; flex-direction: column; gap: 6px; }
+.puces { display: flex; gap: 5px; flex-wrap: wrap; }
+.rangee { flex-direction: row; align-items: center; gap: 8px; }
+.rangee-miniatures { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+.rangee-miniatures img { width: 44px; height: 44px; object-fit: cover; border: 1px solid var(--encre); }
+.rangee-miniatures img.base { outline: 2px solid var(--alerte); outline-offset: 1px; }
+
+.curseurs label { display: grid; grid-template-columns: 56px 1fr 34px; align-items: center; gap: 8px; color: var(--muet); text-transform: uppercase; font-size: 10px; letter-spacing: .06em; }
+.curseurs output { text-align: right; color: var(--encre); font: 11px var(--mono); }
+
+input[type=range] { -webkit-appearance: none; appearance: none; width: 100%; height: 18px; background: transparent; margin: 0; }
+input[type=range]::-webkit-slider-runnable-track { height: 1px; background: var(--encre); }
+input[type=range]::-webkit-slider-thumb { -webkit-appearance: none; width: 9px; height: 16px; background: var(--encre); margin-top: -8px; border: 0; border-radius: 0; }
+input[type=range]:hover::-webkit-slider-thumb { background: var(--alerte); }
+input[type=range]::-moz-range-track { height: 1px; background: var(--encre); }
+input[type=range]::-moz-range-thumb { width: 9px; height: 16px; background: var(--encre); border: 0; border-radius: 0; }
+
+.niveaux { margin-left: auto; display: flex; align-items: flex-end; gap: 3px; height: 22px; }
+.niveaux i { display: block; width: 5px; background: var(--encre); height: 3px; }
+
+.actions { margin-top: auto; display: flex; flex-direction: column; gap: 10px; }
+.actions .deux { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.actions.ligne { flex-direction: row; }
+
+input[type=text] { font: 12px var(--mono); padding: 8px 9px; border: 1px solid var(--encre); border-radius: 0; background: var(--papier); }
+input[type=text]:focus { outline: 2px solid var(--acide); outline-offset: 1px; }
+
+/* ---------- barre de dosage : le cœur du labo ---------- */
+.zone-dosage { flex: none; width: min(680px, 94%); }
+.zone-dosage.verrouille { opacity: .5; pointer-events: none; }
+.dosage-titre { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 10px; }
+.dosage-titre > span:first-child { font: 500 26px/1 var(--titre); text-transform: uppercase; letter-spacing: -.5px; }
+.barre-dosage {
+  position: relative; height: 62px; display: flex; border: 1px solid var(--encre); background: var(--papier);
+  user-select: none; cursor: ew-resize;
+}
+.seg { position: relative; height: 100%; overflow: hidden; background-size: cover; background-position: center; border-right: 1px solid var(--encre); }
+.seg:last-of-type { border-right: 0; }
+.seg.base { box-shadow: inset 0 0 0 4px var(--alerte); }
+.seg .pastille {
+  position: absolute; left: 0; top: 0; max-width: 100%; overflow: hidden; white-space: nowrap;
+  background: var(--encre); color: var(--papier); padding: 2px 7px; font: 10px var(--mono); text-transform: uppercase; letter-spacing: .06em;
+}
+.seg .grand { display: none; }
+.poignee {
+  position: absolute; top: -9px; bottom: -9px; width: 30px; margin-left: -15px; cursor: ew-resize; touch-action: none;
+  display: flex; align-items: center; justify-content: center; outline: none; z-index: 2;
+}
+.poignee::before { content: ""; position: absolute; left: 13px; width: 4px; top: 9px; bottom: 9px; background: var(--acide); box-shadow: 0 0 0 1px var(--encre); }
+.poignee span {
+  position: relative; background: var(--encre); color: var(--papier); font: 12px var(--mono);
+  width: 30px; height: 34px; display: flex; align-items: center; justify-content: center; letter-spacing: -2px;
+}
+.poignee:hover span, .poignee:focus-visible span { background: var(--alerte); color: var(--papier); }
+
+/* version "héros" : en réglage, la barre occupe toute la scène */
+#vue-labo[data-phase="reglage"] .zone-dosage { width: min(960px, 96%); }
+#vue-labo[data-phase="reglage"] .barre-dosage { height: 330px; box-shadow: none; }
+#vue-labo[data-phase="reglage"] .pile canvas { display: none; }
+#vue-labo[data-phase="reglage"] .seg .pastille { font-size: 12px; padding: 4px 10px; }
+#vue-labo[data-phase="reglage"] .seg .grand {
+  display: block; position: absolute; left: 12px; bottom: 6px; font: 500 76px/1 var(--titre); letter-spacing: -3px;
+  color: #fff; mix-blend-mode: normal; color: #fff; text-shadow: 0 2px 14px rgba(0,0,0,.65);                           /* chiffres en négatif : lisibles sur n'importe quelle photo */
+}
+#vue-labo[data-phase="reglage"] .seg .grand small { font-size: 26px; letter-spacing: 0; margin-left: 2px; }
+#vue-labo[data-phase="reglage"] .poignee { top: -14px; bottom: -14px; }
+#vue-labo[data-phase="reglage"] .poignee::before { top: 14px; bottom: 14px; }
+
+/* règle graduée */
+.regle {
+  position: relative; height: 28px; margin-top: 10px;
+  background:
+    linear-gradient(90deg, var(--encre) 1px, transparent 1px) 0 0 / 10% 12px repeat-x,
+    linear-gradient(90deg, var(--encre) 1px, transparent 1px) 0 0 / 2% 6px repeat-x;
+  border-right: 1px solid var(--encre);
+}
+.regle span { position: absolute; top: 14px; transform: translateX(-50%); font-size: 10px; color: var(--muet); }
+.regle span:first-child { transform: none; }
+.regle span:last-child { transform: translateX(-100%); }
+#vue-labo:not([data-phase="reglage"]) .regle, #vue-labo:not([data-phase="reglage"]) .releves { display: none; }
+
+/* tableau de relevés */
+.releves { margin-top: 10px; border-top: 1px solid var(--encre); }
+.rel { display: grid; grid-template-columns: 90px 1fr 60px 60px 60px 60px; gap: 6px; padding: 4px 0; border-bottom: 1px dotted var(--encre); font-size: 11px; }
+.rel span:nth-child(n+3) { text-align: right; }
+.rel.tete { color: var(--muet); text-transform: uppercase; font-size: 10px; letter-spacing: .08em; }
+
+/* ---------- choix des traces à ajouter ---------- */
+.ajout-traces { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.ajout-traces button { padding: 0; border: 1px solid var(--encre); background: var(--fond-scene); cursor: pointer; position: relative; }
+.ajout-traces img { width: 100%; aspect-ratio: 1; object-fit: cover; display: block; }
+.ajout-traces button:hover img { filter: invert(1); }
+.ajout-traces button.choisie { outline: 3px solid var(--acide); outline-offset: 0; box-shadow: none; }
+.ajout-traces button span { position: absolute; left: 0; top: 0; font: 10px var(--mono); background: var(--encre); color: var(--papier); padding: 0 4px; }
+
+/* ---------- fenêtre de détail ---------- */
+.modale { position: fixed; inset: 0; background: rgba(11, 13, 12, .6); display: flex; align-items: center; justify-content: center; z-index: 10; }
+.fenetre {
+  background: var(--papier); border: 1px solid var(--encre); box-shadow: none;
+  display: flex; width: min(880px, 88vw); height: min(540px, 80vh); overflow: hidden;
+}
+.image-detail { flex: none; height: 100%; aspect-ratio: 1; background: var(--fond-scene); position: relative; border-right: 1px solid var(--encre); }
+.image-detail canvas { width: 100%; height: 100%; display: block; }
+.infos-detail { flex: 1; min-width: 0; padding: 16px; display: flex; flex-direction: column; gap: 12px; overflow-y: auto; }
+.ligne-titre { display: flex; justify-content: space-between; align-items: baseline; }
+.ligne-titre b { font: 500 22px/1 var(--titre); text-transform: uppercase; letter-spacing: -.4px; }
+
+/* ---------- messages ---------- */
+.avertissement { position: fixed; left: 50%; top: 84px; transform: translateX(-50%); z-index: 20; background: var(--acide); color: var(--papier); border: 1px solid var(--encre); box-shadow: none; padding: 10px 16px; max-width: 640px; }
+.toast { position: fixed; left: 50%; bottom: 150px; transform: translateX(-50%); z-index: 20; background: var(--encre); color: var(--papier); padding: 8px 14px; text-transform: uppercase; letter-spacing: .06em; font-size: 11px; }
+
+
+/* =============================================================
+   v5 — une seule palette, collection en bandes qui défilent
+   ============================================================= */
+body { letter-spacing: .01em; }
+.horloge, .nav nav button i, #aide-selection, #recette-survol, .releves, .regle { display: none !important; }
+.zone, .scene { background-image: none; }
+.nav { border-bottom: 0; height: 60px; padding: 0 24px; }
+.logo { font-size: 20px; letter-spacing: .02em; font-weight: 500; text-transform: none; }
+.nav nav button { border: 0; padding: 6px 12px; letter-spacing: .08em; color: var(--muet); }
+.nav nav button:hover { color: var(--encre); border: 0; }
+.nav nav button.actif { background: none; color: var(--encre); box-shadow: inset 0 -2px 0 var(--acide); }
+.nav nav button.actif i { color: inherit; }
+.entete { border-bottom: 0; }
+
+/* --- badge chercheur dans l'en-tête --- */
+.badge-chercheur {
+  display: inline-flex; align-items: center; gap: 7px;
+  padding: 5px 10px; margin-left: 8px;
+  background: var(--papier); border: 1px solid var(--encre);
+  font: 11px var(--mono); color: var(--encre);
+  text-transform: uppercase; letter-spacing: .06em; cursor: pointer;
+  transition: background .15s, color .15s;
+}
+.badge-chercheur:hover { background: var(--encre); color: var(--papier); }
+.badge-chercheur .point-statut {
+  width: 7px; height: 7px; border-radius: 50%; background: var(--acide); flex: none;
+}
+
+/* --- carte d'accès chercheur (modale d'accueil) --- */
+#modale-chercheur { z-index: 30; background: rgba(26, 25, 30, .55); backdrop-filter: blur(2px); }
+.carte-chercheur {
+  width: min(440px, 90vw);
+  background: var(--papier);
+  border: 1px solid var(--encre);
+  box-shadow: none;
+  display: flex; flex-direction: column;
+}
+.carte-entete {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 10px 16px;
+  background: var(--encre); color: var(--papier);
+  font-size: 10px; letter-spacing: .1em; text-transform: uppercase;
+}
+.carte-corps {
+  padding: 22px 20px 18px;
+  display: flex; flex-direction: column; gap: 14px;
+}
+.carte-titre {
+  font: 500 24px/1.1 var(--titre); letter-spacing: -.3px;
+}
+.carte-champ { display: flex; flex-direction: column; gap: 6px; margin-top: 4px; }
+.carte-champ input { width: 100%; font-size: 13px; padding: 10px 11px; }
+.carte-meta {
+  display: flex; justify-content: space-between; align-items: center;
+  padding-top: 10px; border-top: 1px dotted var(--trait);
+  font-size: 10px; color: var(--muet); letter-spacing: .06em; text-transform: uppercase;
+}
+.carte-meta b { color: var(--acide); font-weight: 600; }
+.carte-actions {
+  padding: 0 20px 20px;
+  display: flex; flex-direction: column; gap: 10px; align-items: stretch;
+}
+.carte-actions .lien { align-self: center; font-size: 10px; }
+
+/* --- collection : longues bandes N&B (2 rangées de 10 = 20 emplacements) ; au survol / clic : carré couleur --- */
+.defile { flex: 1; min-width: 0; display: flex; align-items: center; overflow: hidden; }
+.accordeon {
+  --h: min(32vh, 270px);
+  display: flex; flex-direction: column; justify-content: center; gap: 14px; padding: 14px 24px; width: 100%; height: 100%;
+  overflow-x: auto; overflow-y: hidden; scrollbar-width: thin; scrollbar-color: var(--encre) transparent;
+}
+.accordeon .rangee-traces {
+  display: flex; align-items: center; gap: 10px; width: 100%; height: var(--h);
+}
+.accordeon .tuile {
+  flex: 1 1 0; min-width: 68px; height: var(--h); position: relative; overflow: hidden; padding: 0; background: var(--fond-scene); border-radius: 2px;
+  transition: flex .6s cubic-bezier(.2,.8,.2,1), width .6s cubic-bezier(.2,.8,.2,1);
+  animation: rideau .9s cubic-bezier(.2,.8,.2,1) both; animation-delay: calc(var(--i) * 45ms);
+}
+.accordeon .tuile:hover, .accordeon .tuile.choisie { flex: 0 0 var(--h); width: var(--h); }
+.accordeon .tuile.vide-slot {
+  cursor: default;
+  border: 1px dashed var(--trait);
+  background: transparent;
+}
+.accordeon .tuile.vide-slot:hover { flex: 1 1 0; width: auto; }
+.accordeon .tuile.vide-slot .num {
+  color: var(--gris);
+  text-shadow: none;
+}
+@keyframes rideau { from { clip-path: inset(100% 0 0 0); } to { clip-path: inset(0); } }
+.accordeon .tuile img {
+  position: absolute; inset: 0; width: 100%; height: 100%; aspect-ratio: auto; object-fit: cover; border: 0; border-radius: 0; box-shadow: none; filter: none; transform: none;
+  transition: opacity .5s;
+}
+.accordeon .tuile .co { opacity: 0; }
+.accordeon .tuile:hover .co, .accordeon .tuile.choisie .co { opacity: 1; }
+.accordeon .tuile:hover .nb, .accordeon .tuile.choisie .nb { opacity: 0; }
+.accordeon .tuile .num {
+  position: absolute; left: 12px; bottom: 10px; top: auto; color: #fff; background: none; padding: 0; font-size: 11px; letter-spacing: .06em; text-shadow: 0 1px 8px rgba(0,0,0,.75);
+}
+.accordeon .tuile .nom {
+  position: absolute; left: 12px; right: 12px; bottom: 28px;
+  font: 600 clamp(17px, 1.9vw, 24px)/1.12 var(--titre);
+  letter-spacing: -.015em;
+  color: #fff;
+  background: none;
+  padding: 0;
+  white-space: normal;
+  word-break: keep-all;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity .5s .1s, transform .6s .1s;
+  text-shadow: 0 2px 14px rgba(0,0,0,.72);
+}
+.accordeon .tuile:hover .nom, .accordeon .tuile.choisie .nom {
+  opacity: 1;
+  transform: none;
+}
+.accordeon .tuile.dans-labo { box-shadow: inset 0 0 0 3px var(--acide); }
+.accordeon .tuile.dans-labo::after { content: ""; position: absolute; right: 12px; top: 12px; left: auto; bottom: auto; width: 10px; height: 10px; padding: 0; border: 0; border-radius: 50%; background: var(--acide); box-shadow: 0 0 0 1px var(--encre); }
+
+/* --- panneau d'informations : clair, lisible --- */
+.panneau { width: 260px; border-left: 1px solid var(--trait); background: var(--papier); color: var(--encre); gap: 16px; }
+.panneau .titre-panneau { font: 500 22px/1.1 var(--titre); text-transform: none; letter-spacing: 0; }
+.panneau img.grande { border: 0; border-radius: 2px; }
+.ligne-info { border-color: var(--trait); }
+
+.barre { border-top: 1px solid var(--trait); background: var(--papier); }
+.titre-plateau { color: var(--muet); }
+.btn { box-shadow: none; }
+.btn:hover { box-shadow: none; }
+
+/* --- archive --- */
+#grille-archive { gap: 14px 12px; padding: 6px 24px 24px; grid-template-columns: repeat(auto-fill, 150px); justify-content: start; }
+#grille-archive .tuile img { border: 0; border-radius: 2px; }
+#grille-archive .tuile:hover img { filter: none; }
+#grille-archive .tuile { transition: transform .35s cubic-bezier(.2,.8,.2,1); }
+#grille-archive .tuile:hover { transform: translateY(-5px); }
+#grille-archive .tuile .leg { display: flex; justify-content: space-between; align-items: center; gap: 6px; margin-top: 6px; font-size: 10px; color: var(--muet); }
+#grille-archive .tuile .auteur-tag { color: var(--encre); font-weight: 500; }
+
+@media (prefers-reduced-motion: reduce) { .accordeon .tuile { animation: none; transition: none; } }
+
+.regle-vies { padding: 10px 12px; border: 1px solid var(--trait); background: var(--fond-scene); }
+.regle-vies p { margin: 0; font-size: 11px; line-height: 1.4; }
+
+/* --- grade, tampons --- */
+.badge-grade { margin-left: 4px; padding-left: 8px; border-left: 1px solid var(--trait); color: var(--muet); }
+.carte-grade { padding: 10px 12px; border: 1px solid var(--trait); display: flex; flex-direction: column; gap: 8px; }
+.grade-ligne { display: flex; justify-content: space-between; align-items: baseline; }
+.grade-ligne .etiquette { margin: 0; }
+.grade-ligne b { font-weight: 500; font-size: 13px; }
+.grade-barre { height: 4px; background: var(--trait); }
+.grade-barre i { display: block; height: 100%; width: 0; background: var(--acide); transition: width .5s; }
+.tampons { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+.tampon-case {
+  display: flex; align-items: center; justify-content: center; text-align: center; min-height: 40px; padding: 4px;
+  border: 1px dashed var(--gris); color: var(--gris); font-size: 8px; letter-spacing: .06em; text-transform: uppercase; line-height: 1.2;
+}
+.tampon-case.obtenu { border: 2px solid var(--acide); color: var(--acide); font-weight: 700; transform: rotate(-5deg); }
+.tampon-case.obtenu:nth-child(even) { transform: rotate(4deg); }
+
+/* tampon obtenu : petite pastille plate qui glisse en bas à gauche */
+.tampon {
+  position: fixed; left: 24px; bottom: 96px; z-index: 40; pointer-events: none;
+  display: flex; flex-direction: column; gap: 2px; min-width: 180px;
+  background: var(--acide); color: var(--papier); padding: 10px 16px 11px;
+  font: 700 14px/1.2 var(--titre); letter-spacing: .04em; text-transform: uppercase;
+  animation: glisse 2.2s cubic-bezier(.2, .9, .2, 1) forwards;
+}
+.tampon small { font-size: 10px; letter-spacing: .24em; font-weight: 400; opacity: .75; }
+.tampon.promotion { background: var(--encre); }
+@keyframes glisse {
+  0% { opacity: 0; transform: translateX(-30px); }
+  12% { opacity: 1; transform: translateX(0); }
+  82% { opacity: 1; transform: translateX(0); }
+  100% { opacity: 0; transform: translateX(0); }
+}
+@media (prefers-reduced-motion: reduce) { .tampon { animation: none; opacity: 1; } }
+
+/* archive : le cadre de la fusion nouvelle / survolée ne doit plus être coupé en haut */
+#grille-archive { padding-top: 18px; }
+#grille-archive .tuile.nouveau img { outline: 2px solid var(--alerte); outline-offset: 2px; }
+#grille-archive .tuile:focus { outline: none; }
+#grille-archive .tuile:focus-visible img { outline: 2px solid var(--acide); outline-offset: 2px; }

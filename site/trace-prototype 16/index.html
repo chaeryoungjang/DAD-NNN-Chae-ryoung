@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TRACES — fusion de traces éphémères</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="marque">
+    <b class="logo">TRACES</b>
+  </div>
+  <nav>
+    <button data-vue="collection" class="actif"><i>01</i> Collection</button>
+    <button data-vue="labo"><i>02</i> Laboratoire</button>
+    <button data-vue="archive"><i>03</i> Archive</button>
+  </nav>
+  <button type="button" id="btn-badge-chercheur" class="badge-chercheur" title="Modifier la carte de chercheur">
+    <span class="point-statut"></span>
+    <span id="badge-chercheur-nom">Chercheur</span><span id="badge-grade" class="badge-grade"></span>
+  </button>
+</header>
+
+<main>
+
+  <!-- ① COLLECTION + ② PANNEAU D'INFORMATIONS -->
+  <section id="vue-collection" class="vue">
+    <div class="zone">
+      <div class="defile" id="defile-traces">
+                <div id="grille-traces" class="accordeon"></div>
+      </div>
+      <aside id="panneau-trace" class="panneau" hidden></aside>
+    </div>
+    <div class="barre" id="barre-selection">
+      <div class="plateau">
+        <span class="titre-plateau">Dans le labo<b id="compte-plateau">0/3</b></span>
+        <span id="plateau"></span>
+      </div>
+      <div class="plateau">
+        <span class="muet" id="aide-selection"></span>
+        <button class="btn plein" id="btn-lancer">Lancer la fusion</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ③ LABORATOIRE (réglages → animation → résultat) -->
+  <section id="vue-labo" class="vue" hidden>
+    <div id="bandeau-remix" class="bandeau" hidden></div>
+    <div class="zone">
+      <div class="scene">
+        <div class="pile">
+          <canvas id="scene" width="1000" height="680"></canvas>
+
+          <!-- Barre de dosage : chaque trace remplit une part de la barre. Glisser les séparateurs. -->
+          <div id="zone-dosage" class="zone-dosage">
+            <div class="dosage-titre"><span>Dosage</span><span class="muet petit">Glissez les séparateurs · 10 % minimum par élément · Σ = 100 %</span></div>
+            <div id="barre-dosage" class="barre-dosage"></div>
+            <div id="regle" class="regle"></div>
+            <div id="releves" class="releves"></div>
+          </div>
+        </div>
+        <span id="etat-scene" class="legende-scene"></span>
+      </div>
+
+      <!-- Panneau de réglages -->
+      <aside id="panneau-labo" class="panneau large">
+        <div class="titre-panneau">Réglages</div>
+
+        <!-- Visible seulement quand on AJOUTE à une fusion existante -->
+        <div class="groupe" id="groupe-ajout" hidden>
+          <div class="etiquette">Ajouter à la fusion de base <span class="petit">(1 ou 2 traces)</span></div>
+          <div id="ajout-traces" class="ajout-traces"></div>
+        </div>
+
+        <div class="groupe">
+          <div class="etiquette">Mode de fusion</div>
+          <div id="modes" class="puces"></div>
+          <div id="aide-mode" class="muet petit"></div>
+        </div>
+
+        <div class="groupe curseurs">
+          <label><span>Force</span><input type="range" id="c-force" min="0" max="100"><output id="o-force"></output></label>
+          <label><span>Seuil</span><input type="range" id="c-seuil" min="0" max="100"><output id="o-seuil"></output></label>
+          <label><span>Pixels</span><input type="range" id="c-pixels" min="1" max="24"><output id="o-pixels"></output></label>
+          <label><span>Grain</span><input type="range" id="c-grain" min="0" max="100"><output id="o-grain"></output></label>
+        </div>
+
+        <div class="groupe">
+          <div class="etiquette">Couleur</div>
+          <div id="couleurs" class="puces"></div>
+        </div>
+
+        <div class="groupe rangee">
+          <button class="puce" id="btn-inverser">Inverser</button>
+          <button class="puce" id="btn-son">Son : on</button>
+          <div id="niveaux" class="niveaux" title="Le son suit la lumière, le contraste et le grain"></div>
+        </div>
+
+        <div class="actions">
+          <button class="btn plein" id="btn-fusionner">Fusionner</button>
+          <div class="deux">
+            <button class="btn" id="btn-alea">Aléatoire</button>
+            <button class="btn" id="btn-retour-selection">Changer de traces</button>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Panneau de résultat (affiché après la fusion) -->
+      <aside id="panneau-resultat" class="panneau large" hidden>
+        <div class="titre-panneau">Votre fusion</div>
+        <div id="resume-recette"></div>
+        <input type="text" id="titre-fusion" maxlength="60" placeholder="Titre (facultatif)">
+        <div class="muet petit">L’image et sa recette sont enregistrées ensemble.</div>
+        <div class="actions">
+          <button class="btn plein" id="btn-archiver">Archiver dans le mur commun</button>
+          <button class="btn" id="btn-png">Télécharger en PNG</button>
+          <button class="btn pointille" id="btn-retour-labo">Retour au labo</button>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ⑤ ARCHIVE -->
+  <section id="vue-archive" class="vue" hidden>
+    <div class="entete">
+      <div><b>Mur commun</b> <span class="muet" id="compte-archive"></span></div>
+      <div class="outils">
+        <button class="puce actif" data-tri="recentes">Récentes</button>
+        <button class="puce" data-tri="remixees">Plus remixées</button>
+        <label class="muet petit">Durée de vie
+          <select id="choix-vie"></select>
+        </label>
+      </div>
+    </div>
+    <div class="zone"><div id="grille-archive" class="grille serree"></div></div>
+    <div class="barre">
+      <span id="recette-survol" class="mono">Survolez une fusion pour voir sa recette.</span>
+      <span class="muet petit">Les images s’évaporent, la recette reste.</span>
+    </div>
+  </section>
+
+</main>
+
+<!-- ⑥ FENÊTRE DE DÉTAIL D'UNE FUSION -->
+<div id="modale" class="modale" hidden>
+  <div class="fenetre">
+    <div class="image-detail"><canvas id="canvas-detail" width="600" height="600"></canvas><span id="badge-copie" class="badge" hidden>copie</span></div>
+    <div class="infos-detail">
+      <div class="ligne-titre"><b id="titre-detail"></b><button id="btn-fermer" class="lien">fermer ×</button></div>
+      <div><div class="etiquette">Traces utilisées</div><div id="traces-detail" class="rangee-miniatures"></div></div>
+      <div id="lignes-detail"></div>
+      <div><div class="etiquette">Filiation</div><div id="filiation-detail" class="puces"></div></div>
+      <div class="actions">
+        <button class="btn plein" id="btn-ajouter">Ajouter une trace à cette fusion</button>
+        <div class="deux">
+          <button class="btn" id="btn-reprendre">Rejouer la recette</button>
+          <button class="btn" id="btn-png-detail">Télécharger en PNG</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ⑦ CARTE D'ACCÈS CHERCHEUR (entrée au laboratoire) -->
+<div id="modale-chercheur" class="modale" hidden>
+  <form id="form-chercheur" class="carte-chercheur" autocomplete="off">
+    <div class="carte-entete">
+      <span>LABORATOIRE TRACES · ACCRÉDITATION</span>
+      <span id="carte-matricule" class="mono">ID #001</span>
+    </div>
+    <div class="carte-corps">
+      <div class="carte-titre">Carte de chercheur</div>
+      <p class="muet">Identifiez-vous pour signer vos fusions et les partager dans le mur commun.</p>
+      <div class="regle-vies">
+        <p>Expérimentez sans limite. Vos fusions, vos tampons et votre grade sont enregistrés sous votre nom, sur tous vos appareils.</p>
+      </div>
+      <div class="carte-grade">
+        <div class="grade-ligne"><span class="etiquette">Grade</span><b id="carte-grade-nom"></b></div>
+        <div class="grade-barre"><i id="carte-grade-barre"></i></div>
+        <div id="carte-tampons" class="tampons"></div>
+      </div>
+      <label class="carte-champ" for="input-chercheur">
+        <span class="etiquette">Nom / Pseudonyme</span>
+        <input type="text" id="input-chercheur" maxlength="28" placeholder="Ex. Chae-Ryoung, Labo_04…" required>
+      </label>
+      <div class="carte-meta">
+        <span>STATUT : <b>ACTIF</b></span>
+        <span id="carte-date"></span>
+      </div>
+    </div>
+    <div class="carte-actions">
+      <button type="submit" class="btn plein">Entrer dans le laboratoire</button>
+      <button type="button" id="btn-anonyme" class="lien">Continuer en chercheur anonyme →</button>
+    </div>
+  </form>
+</div>
+
+<div id="avertissement" class="avertissement" hidden></div>
+<div id="toast" class="toast" hidden></div>
+
+<script src="js/images.js"></script>
+<script src="js/data.js"></script>
+<script src="js/fusion.js"></script>
+<script src="js/son.js"></script>
+<script src="js/partage.js"></script>
+<script src="js/archive.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
