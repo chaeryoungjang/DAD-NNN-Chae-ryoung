@@ -79,6 +79,14 @@ Conception d'un outil web d'édition participative permettant à chaque utilisat
 ## Journal de bord
 *Ajoutez une entrée à chaque jour de cours, la plus récente en haut.*
 
+### 02/12/2026
+- **Ce que j'ai fait :** Présentation orale de 3 minutes sur *Trace Synthesizer* et prise en compte des retours du professeur sur l'avancement, la documentation, les références et la mise en espace.
+- **Problèmes rencontrés :** Le format de 3 minutes est adapté à l'entraînement, et les explications ainsi que les références ont aidé à mieux comprendre le projet. En revanche, il manquait un lien direct vers le site interactif, une distinction claire dans le markdown entre les photos d'origine, les résultats de fusion et les étapes du processus (ainsi que la présence de ces fichiers dans le dossier du projet), et davantage de maquettes graphiques et de références visuelles pour montrer l'orientation des écrans. Il faut aussi aller à l'essentiel à l'oral malgré la richesse des idées.
+- **Prochaine étape :** Ajouter le lien du site en ligne dans la documentation, organiser et distinguer clairement les images sources, les résultats de fusion et les étapes du processus (dans le dossier et la fiche), enrichir les maquettes graphiques et les références visuelles, et synthétiser davantage le propos à l'oral.
+- **Captures / liens :**
+
+
+
 ### 01/12/2026
 - **Ce que j'ai fait :** Bilan de mi-parcours avec l'enseignant, puis journée consacrée aux références.
   - *Retours :* l'outil fonctionne et les résultats visuels sont intéressants ; la question n'est plus technique mais celle du sens (où est la valeur du projet quand le code est facile à produire avec l'IA, quelle forme finale, qui peut publier, quel vocabulaire, quelles références).
