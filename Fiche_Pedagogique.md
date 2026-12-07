@@ -101,7 +101,7 @@ Conception d'un outil web d'édition participative permettant à chaque utilisat
 | :---: | :---: | :---: |
 | *Sol LeWitt* | *Karl Blossfeldt* | *Man Ray & Marcel Duchamp* |
 
-| <img src="img/screenshot_collection.jpg" width="220" alt="Capture collection"> | <img src="img/screenshot_laboratoire.jpg" width="220" alt="Capture laboratoire"> | <img src="img/screenshot_labo.jpg" width="220" alt="Capture vue fusion"> | <img src="img/screenshot_mur.jpg" width="220" alt="Capture sélection"> |
+| <img src="img/screenshot/screenshot_collection.jpg" width="220" alt="Capture collection"> | <img src="img/screenshot/screenshot_laboratoire.jpg" width="220" alt="Capture laboratoire"> | <img src="img/screenshot/screenshot_labo.jpg" width="220" alt="Capture vue fusion"> | <img src="img/screenshot/screenshot_mur.jpg" width="220" alt="Capture sélection"> |
 | :---: | :---: | :---: | :---: |
 | *État du site : mur commun / collection* | *État du site : laboratoire* | *État du site : résultat de fusion* | *État du site : sélection* |
 
@@ -111,7 +111,7 @@ Conception d'un outil web d'édition participative permettant à chaque utilisat
 - **Prochaine étape :** Compléter les informations des textures dans `data.js` (lieu, geste, durée), photographier les 20 textures, et tester un stockage partagé (Firebase/Supabase) pour que l'archive soit commune.
 - **Captures / liens :**
 
-| <img src="img/v5_collection.jpg" width="260" alt="Collection en bandes"> | <img src="img/v8_carte.png" width="260" alt="Carte de chercheur"> |
+| <img src="img/screenshot/v5_collection.jpg" width="260" alt="Collection en bandes"> | <img src="img/screenshot/v8_carte.png" width="260" alt="Carte de chercheur"> |
 | :---: | :---: |
 | *Collection : bandes N&B, carré couleur au survol* | *Carte de chercheur : 3 gouttes, grade et tampons* |
 
@@ -121,7 +121,7 @@ Conception d'un outil web d'édition participative permettant à chaque utilisat
 - **Prochaine étape :** Comprendre et modifier les paramètres de base du code (données des traces dans `data.js`, grille et couleurs dans `style.css`) et préparer le bilan de mi-parcours (01/12).
 - **Captures / liens :**
 
-| <img src="img/screenshot_1.jpg" width="260" alt="Maquette numérique - Sélection"> | <img src="img/screenshot_2.jpg" width="260" alt="Maquette numérique - Laboratoire"> |
+| <img src="img/screenshot/screenshot_1.jpg" width="260" alt="Maquette numérique - Sélection"> | <img src="img/screenshot/screenshot_2.jpg" width="260" alt="Maquette numérique - Laboratoire"> |
 | :---: | :---: |
 | *Maquette numérique : écran de sélection et panneau d'informations* | *Maquette numérique : interface du laboratoire de fusion* |
 
@@ -136,7 +136,7 @@ Conception d'un outil web d'édition participative permettant à chaque utilisat
 - **Captures / liens :**
 
 <p>
-  <img src="img/note5.png" width="220" alt="Croquis d'interface">
+  <img src="img/carnet/note5.png" width="220" alt="Croquis d'interface">
   <img src="img/texture_02_color.jpg" width="220" alt="Texture 02 couleur">
   <img src="img/texture_10_color.jpg" width="220" alt="Texture 10 couleur">
    <img src="img/texture_10.jpg" width="220" alt="Texture 10 couleur">
