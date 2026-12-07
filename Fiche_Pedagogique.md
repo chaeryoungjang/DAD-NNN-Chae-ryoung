@@ -80,9 +80,9 @@ Conception d'un outil web d'édition participative permettant à chaque utilisat
 *Ajoutez une entrée à chaque jour de cours, la plus récente en haut.*
 
 ### 02/12/2026
-- **Ce que j'ai fait :** Présentation orale de 3 minutes sur *Trace Synthesizer* et prise en compte des retours du professeur sur l'avancement, la documentation, les références et la mise en espace.
+- **Ce que j'ai fait :** Complément et organisation des contenus à publier sur GitHub. Présentation orale de 3 minutes sur *Trace Synthesizer* et prise en compte des retours du professeur sur l'avancement, la documentation, les références et la mise en espace.
 - **Problèmes rencontrés :** Le format de 3 minutes est adapté à l'entraînement, et les explications ainsi que les références ont aidé à mieux comprendre le projet. En revanche, il manquait un lien direct vers le site interactif, une distinction claire dans le markdown entre les photos d'origine, les résultats de fusion et les étapes du processus (ainsi que la présence de ces fichiers dans le dossier du projet), et davantage de maquettes graphiques et de références visuelles pour montrer l'orientation des écrans. Il faut aussi aller à l'essentiel à l'oral malgré la richesse des idées.
-- **Prochaine étape :** Ajouter le lien du site en ligne dans la documentation, organiser et distinguer clairement les images sources, les résultats de fusion et les étapes du processus (dans le dossier et la fiche), enrichir les maquettes graphiques et les références visuelles, et synthétiser davantage le propos à l'oral.
+- **Prochaine étape :** Ajouter le lien du site en ligne dans la documentation, organiser et distinguer clairement les images sources, les résultats de fusion et les étapes du processus (dans le dossier et la fiche), enrichir les maquettes graphiques et les références visuelles, et structurer le contenu de la présentation orale.
 - **Captures / liens :**
 
 
@@ -97,7 +97,7 @@ Conception d'un outil web d'édition participative permettant à chaque utilisat
 - **Prochaine étape :** Compléter les fiches des textures (lieu, geste, durée, retouche) ; limiter la longueur des noms et titres et prévoir la suppression d'une fusion (modération) ; mettre l'archive en ligne avec Supabase ; rédiger une déclaration d'intention ; écrire moi-même une petite fonction avant le test écrit du 10/12.
 - **Captures / liens :**
 
-| <img src="img/SolLewitt.jpg" width="240" alt="Sol LeWitt"> | <img src="img/KarlBlossfeldt.jpg" width="240" alt="Karl Blossfeldt"> | <img src="img/ManRay_MarcelDuchamp.jpg" width="240" alt="Élevage de poussière"> |
+| <img src="img/reference/SolLewitt.jpg" width="240" alt="Sol LeWitt"> | <img src="img/reference/KarlBlossfeldt.jpg" width="240" alt="Karl Blossfeldt"> | <img src="img/reference/ManRay_MarcelDuchamp.jpg" width="240" alt="Élevage de poussière"> |
 | :---: | :---: | :---: |
 | *Sol LeWitt* | *Karl Blossfeldt* | *Man Ray & Marcel Duchamp* |
 
@@ -111,7 +111,7 @@ Conception d'un outil web d'édition participative permettant à chaque utilisat
 - **Prochaine étape :** Compléter les informations des textures dans `data.js` (lieu, geste, durée), photographier les 20 textures, et tester un stockage partagé (Firebase/Supabase) pour que l'archive soit commune.
 - **Captures / liens :**
 
-| <img src="img/screenshot/v5_collection.jpg" width="260" alt="Collection en bandes"> | <img src="img/screenshot/v8_carte.png" width="260" alt="Carte de chercheur"> |
+| <img src="img/screenshot/v5_collection.jpg" width="300" alt="Collection en bandes"> | <img src="img/screenshot/v8_carte.png" width="300" alt="Carte de chercheur"> |
 | :---: | :---: |
 | *Collection : bandes N&B, carré couleur au survol* | *Carte de chercheur : 3 gouttes, grade et tampons* |
 
@@ -121,7 +121,7 @@ Conception d'un outil web d'édition participative permettant à chaque utilisat
 - **Prochaine étape :** Comprendre et modifier les paramètres de base du code (données des traces dans `data.js`, grille et couleurs dans `style.css`) et préparer le bilan de mi-parcours (01/12).
 - **Captures / liens :**
 
-| <img src="img/screenshot/screenshot_1.jpg" width="260" alt="Maquette numérique - Sélection"> | <img src="img/screenshot/screenshot_2.jpg" width="260" alt="Maquette numérique - Laboratoire"> |
+| <img src="img/screenshot/screenshot_1.jpg" width="300" alt="Maquette numérique - Sélection"> | <img src="img/screenshot/screenshot_2.jpg" width="300" alt="Maquette numérique - Laboratoire"> |
 | :---: | :---: |
 | *Maquette numérique : écran de sélection et panneau d'informations* | *Maquette numérique : interface du laboratoire de fusion* |
 
@@ -137,9 +137,9 @@ Conception d'un outil web d'édition participative permettant à chaque utilisat
 
 <p>
   <img src="img/carnet/note5.png" width="220" alt="Croquis d'interface">
-  <img src="img/texture_02_color.jpg" width="220" alt="Texture 02 couleur">
-  <img src="img/texture_10_color.jpg" width="220" alt="Texture 10 couleur">
-   <img src="img/texture_10.jpg" width="220" alt="Texture 10 couleur">
+  <img src="img/photo_originale/texture5.jpg" width="220" alt="Texture 5 Photo originale">
+  <img src="img/texture/texture5_1.jpg" width="220" alt="Texture 5 couleur">
+   <img src="img/texture/texture5_2.jpg" width="220" alt="Texture 5 Noir & Blanc">
 </p>
 
 ### 24/11/2026
@@ -149,10 +149,10 @@ Conception d'un outil web d'édition participative permettant à chaque utilisat
 - **Captures / liens :**
 
 <p>
-  <img src="img/note1.png" width="200" alt="Note de recherche 1">
-  <img src="img/note2.png" width="200" alt="Note de recherche 2">
-  <img src="img/note3.png" width="200" alt="Note de recherche 3">
-  <img src="img/note4.png" width="200" alt="Note de recherche 4">
+  <img src="img/carnet/note1.png" width="200" alt="Note de recherche 1">
+  <img src="img/carnet/note2.png" width="200" alt="Note de recherche 2">
+  <img src="img/carnet/note3.png" width="200" alt="Note de recherche 3">
+  <img src="img/carnet/note4.png" width="200" alt="Note de recherche 4">
 </p>
 
 ### 23/11/2026
