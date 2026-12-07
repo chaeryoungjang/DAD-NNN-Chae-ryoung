@@ -90,6 +90,14 @@ Conception d'un outil web d'édition participative permettant à chaque utilisat
 - **Prochaine étape :** Compléter les fiches des textures (lieu, geste, durée, date) ; mettre à jour le site en ligne (GitHub Pages) avec cette version ; créer la base en ligne (Supabase) pour que le mur commun soit vraiment partagé ; écrire moi-même une petite fonction avant le test écrit du 10/12 ; remplir la présentation orale et les captures du 02/12.
 - **Captures / liens :**
 
+| <img src="img/screenshot/screenshot_3.png" width="420" alt="Interface Collection 10 + 8 et titre BBH Bartle"> |
+| :---: |
+| *Interface mise à jour : grille 10 + 8 (18 textures) et titre BBH Bartle* |
+
+| <img src="img/texture/texture16_1.jpg" width="150" alt="Texture 16 couleur"> | <img src="img/texture/texture16_2.jpg" width="150" alt="Texture 16 noir et blanc"> | <img src="img/texture/texture17_1.jpg" width="150" alt="Texture 17 couleur"> | <img src="img/texture/texture17_2.jpg" width="150" alt="Texture 17 noir et blanc"> |
+| :---: | :---: | :---: | :---: |
+| *#16 couleur* | *#16 noir et blanc* | *#17 couleur* | *#17 noir et blanc* |
+
 ### 02/12/2026
 - **Ce que j'ai fait :** Complément et organisation des contenus à publier sur GitHub. Présentation orale de 3 minutes sur *Trace Synthesizer* et prise en compte des retours du professeur sur l'avancement, la documentation, les références et la mise en espace.
 - **Problèmes rencontrés :** Le format de 3 minutes est adapté à l'entraînement, et les explications ainsi que les références ont aidé à mieux comprendre le projet. En revanche, il manquait un lien direct vers le site interactif, une distinction claire dans le markdown entre les photos d'origine, les résultats de fusion et les étapes du processus (ainsi que la présence de ces fichiers dans le dossier du projet), et davantage de maquettes graphiques et de références visuelles pour montrer l'orientation des écrans. Il faut aussi aller à l'essentiel à l'oral malgré la richesse des idées.
