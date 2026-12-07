@@ -79,6 +79,17 @@ Conception d'un outil web d'édition participative permettant à chaque utilisat
 ## Journal de bord
 *Ajoutez une entrée à chaque jour de cours, la plus récente en haut.*
 
+### 07/12/2026
+- **Ce que j'ai fait :**
+  - *Photos :* j'ai photographié et retouché 11 nouvelles textures (#08 à #18), chacune en version couleur et en noir et blanc (800×800 px). La collection compte maintenant **18 textures** au lieu de 7.
+  - *Numérotation :* les numéros affichés sur le site (#01 à #18) suivent maintenant l'ordre des fichiers (`texture1_1.jpg`, `texture1_2.jpg`, etc.).
+  - *Mise en page :* la collection remplit tout l'écran (marges et espaces réduits à 4 px). Je n'ai pas atteint 20 textures, donc j'ai supprimé les cases vides : 10 photos en haut, 8 en bas. Dans l'archive, les images sont plus grandes et remplissent la largeur.
+  - *Titre :* j'ai changé la police du titre TRACES pour **BBH Bartle** (Google Fonts, licence libre), plus large et plus affirmée.
+  - *Références visuelles :* j'ai ajouté une partie « Direction graphique » et cherché des références pour la mise en page du site : Wim Crouwel (grille et petites capitales), Bernd et Hilla Becher (grille de photos de même format), Rhizome ArtBase (archive en ligne avec auteur et date) et Teenage Engineering (interface d'instrument). J'ai aussi comparé mes maquettes du 27/11 avec le site actuel.
+- **Problèmes rencontrés :**
+- **Prochaine étape :** Compléter les fiches des textures (lieu, geste, durée, date) ; mettre à jour le site en ligne (GitHub Pages) avec cette version ; créer la base en ligne (Supabase) pour que le mur commun soit vraiment partagé ; écrire moi-même une petite fonction avant le test écrit du 10/12 ; remplir la présentation orale et les captures du 02/12.
+- **Captures / liens :**
+
 ### 02/12/2026
 - **Ce que j'ai fait :** Complément et organisation des contenus à publier sur GitHub. Présentation orale de 3 minutes sur *Trace Synthesizer* et prise en compte des retours du professeur sur l'avancement, la documentation, les références et la mise en espace.
 - **Problèmes rencontrés :** Le format de 3 minutes est adapté à l'entraînement, et les explications ainsi que les références ont aidé à mieux comprendre le projet. En revanche, il manquait un lien direct vers le site interactif, une distinction claire dans le markdown entre les photos d'origine, les résultats de fusion et les étapes du processus (ainsi que la présence de ces fichiers dans le dossier du projet), et davantage de maquettes graphiques et de références visuelles pour montrer l'orientation des écrans. Il faut aussi aller à l'essentiel à l'oral malgré la richesse des idées.
@@ -111,7 +122,7 @@ Conception d'un outil web d'édition participative permettant à chaque utilisat
 - **Prochaine étape :** Compléter les informations des textures dans `data.js` (lieu, geste, durée), photographier les 20 textures, et tester un stockage partagé (Firebase/Supabase) pour que l'archive soit commune.
 - **Captures / liens :**
 
-| <img src="img/screenshot/v5_collection.jpg" width="300" alt="Collection en bandes"> | <img src="img/screenshot/v8_carte.png" width="300" alt="Carte de chercheur"> |
+| <img src="img/screenshot/v5_collection.jpg" width="350" alt="Collection en bandes"> | <img src="img/screenshot/v8_carte.png" width="350" alt="Carte de chercheur"> |
 | :---: | :---: |
 | *Collection : bandes N&B, carré couleur au survol* | *Carte de chercheur : 3 gouttes, grade et tampons* |
 
