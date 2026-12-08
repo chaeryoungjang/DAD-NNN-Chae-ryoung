@@ -95,6 +95,7 @@ Conception d'un outil web d'édition participative permettant à chaque utilisat
     <img src="img/screenshot/screenshot_0812_3.png
     " width="400" alt="Retouches d'interface(3) du 08/12/2026"> 
 </p>
+| <img src="img/screenshot/screenshot_0812_1.png" width="420" alt="Retouches d'interface du 08/12/2026"> |
 
 ### 07/12/2026
 - **Ce que j'ai fait :**
