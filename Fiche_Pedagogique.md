@@ -79,13 +79,29 @@ Conception d'un outil web d'édition participative permettant à chaque utilisat
 ## Journal de bord
 *Ajoutez une entrée à chaque jour de cours, la plus récente en haut.*
 
+### 08/12/2026
+- **Ce que j'ai fait :**
+  - *Références :* j'ai clarifié et organisé les références qui correspondent à mon projet (Sol LeWitt autour du protocole et de la *formule*, Are.na pour l'archive collaborative et la filiation, la carte de chercheur et la mise en page en grille).
+  - *Mise en page et police :* j'ai fait de légères retouches d'interface et de typographie (allègement de certains éléments visuels dans la barre de sélection, la carte chercheur et la barre de dosage en phase de réglage).
+  - *Installation :* j'ai réfléchi à la mise en espace du projet (privilégier des supports légers de type fiche protocole / tickets de formule plutôt qu'une édition lourde pour vendredi, et garder l'impression thermique de *ticket de formule* pour le bilan).
+- **Problèmes rencontrés :**
+- **Prochaine étape :** Mettre à jour les fichiers en local et régénérer les ressources si besoin ; préparer les images/impressions pour l'installation ; exporter et compiler la documentation (processus de travail, captures et références).
+- **Captures / liens :**
+
+ <img src="img/screenshot/screenshot_0812_1.png
+" width="420" alt="Retouches d'interface du 08/12/2026"> 
+<img src="img/screenshot/screenshot_0812_2.png
+" width="420" alt="Retouches d'interface(2) du 08/12/2026"> 
+<img src="img/screenshot/screenshot_0812_3.png
+" width="420" alt="Retouches d'interface(3) du 08/12/2026"> 
+
+
 ### 07/12/2026
 - **Ce que j'ai fait :**
   - *Photos :* j'ai photographié et retouché 11 nouvelles textures (#08 à #18), chacune en version couleur et en noir et blanc (800×800 px). La collection compte maintenant **18 textures** au lieu de 7.
   - *Numérotation :* les numéros affichés sur le site (#01 à #18) suivent maintenant l'ordre des fichiers (`texture1_1.jpg`, `texture1_2.jpg`, etc.).
   - *Mise en page :* la collection remplit tout l'écran (marges et espaces réduits à 4 px). Je n'ai pas atteint 20 textures, donc j'ai supprimé les cases vides : 10 photos en haut, 8 en bas. Dans l'archive, les images sont plus grandes et remplissent la largeur.
   - *Titre :* j'ai changé la police du titre TRACES pour **BBH Bartle** (Google Fonts, licence libre), plus large et plus affirmée.
-  - *Références visuelles :* j'ai ajouté une partie « Direction graphique » et cherché des références pour la mise en page du site : Wim Crouwel (grille et petites capitales), Bernd et Hilla Becher (grille de photos de même format), Rhizome ArtBase (archive en ligne avec auteur et date) et Teenage Engineering (interface d'instrument). J'ai aussi comparé mes maquettes du 27/11 avec le site actuel.
 - **Problèmes rencontrés :**
 - **Prochaine étape :** Compléter les fiches des textures (lieu, geste, durée, date) ; mettre à jour le site en ligne (GitHub Pages) avec cette version ; créer la base en ligne (Supabase) pour que le mur commun soit vraiment partagé ; écrire moi-même une petite fonction avant le test écrit du 10/12 ; remplir la présentation orale et les captures du 02/12.
 - **Captures / liens :**
