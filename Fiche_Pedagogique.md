@@ -87,14 +87,14 @@ Conception d'un outil web d'édition participative permettant à chaque utilisat
 - **Problèmes rencontrés :**
 - **Prochaine étape :** Mettre à jour les fichiers en local et régénérer les ressources si besoin ; préparer les images/impressions pour l'installation ; exporter et compiler la documentation (processus de travail, captures et références).
 - **Captures / liens :**
-
- <img src="img/screenshot/screenshot_0812_1.png
-" width="420" alt="Retouches d'interface du 08/12/2026"> 
-<img src="img/screenshot/screenshot_0812_2.png
-" width="420" alt="Retouches d'interface(2) du 08/12/2026"> 
-<img src="img/screenshot/screenshot_0812_3.png
-" width="420" alt="Retouches d'interface(3) du 08/12/2026"> 
-
+<p>
+   <img src="img/screenshot/screenshot_0812_1.png
+    " width="420" alt="Retouches d'interface du 08/12/2026"> 
+   <img src="img/screenshot/screenshot_0812_2.png
+    " width="420" alt="Retouches d'interface(2) du 08/12/2026"> 
+    <img src="img/screenshot/screenshot_0812_3.png
+    " width="420" alt="Retouches d'interface(3) du 08/12/2026"> 
+</p>
 
 ### 07/12/2026
 - **Ce que j'ai fait :**
