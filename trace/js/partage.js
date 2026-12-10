@@ -20,7 +20,6 @@ const partage = {
       method: methode,
       headers: Object.assign({
         'apikey': PARTAGE.CLE,
-        ...(PARTAGE.CLE.startsWith('eyJ') ? { 'Authorization': 'Bearer ' + PARTAGE.CLE } : {}),
         'Content-Type': 'application/json'
       }, entetes || {}),
       body: corps ? JSON.stringify(corps) : undefined
