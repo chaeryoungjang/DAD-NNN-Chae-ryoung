@@ -28,7 +28,7 @@
 
 #### Sujet du projet
 - **Titre du projet :** Trace Synthesizer
-- **Description du projet (environ 150 mots) :** Ce projet interroge la distinction entre l’*usure* (altération lente et durable) et la *trace* (apparition légère, éphémère et destinée à disparaître : buée, empreinte dans la poussière, trace humide, auréole). À partir d'une collecte photographique de ces traces éphémères du quotidien, je conçois un site web d'édition participative. L'utilisateur sélectionne 2 ou 3 textures et les fusionne en temps réel via différents modes (contraste, tissage, déformation selon la luminosité) tout en générant des sons liés aux caractéristiques de l'image. Lors de la sauvegarde, l'image créée rejoint une archive commune où elle s'efface progressivement avec le temps, comme une trace physique. Toutefois, sa « formule » (combinaison et réglages) demeure enregistrée, permettant aux visiteurs suivants de rejouer et modifier les créations des autres.
+- **Description du projet (environ 150 mots) :** Ce projet interroge la distinction entre l’*usure* (altération lente et durable) et la *trace* (apparition légère, éphémère et destinée à disparaître : buée, empreinte dans la poussière, trace humide, auréole). À partir d'une collecte photographique de ces traces éphémères du quotidien, je conçois un site web d'édition participative. Dans ce laboratoire web, l'utilisateur choisit 2 ou 3 traces parmi 18 et les combine selon un *dosage* et des modes de fusion (*Différence*, *Tissage*, *Mapping*) tout en générant une lecture sonore de l'image. Dans l'archive commune, l'image créée s'efface progressivement avec le temps, mais sa **formule** (combinaison et réglages) reste enregistrée : chacun peut la rejouer et la remixer, poursuivant ainsi un travail collectif.
 
 #### Thématiques de recherche
 - **Thématiques que vous souhaitez explorer :** La trace éphémère comme matière graphique et sonore ; la mémoire numérique, l'effacement et l'édition participative sur le web.
@@ -59,6 +59,10 @@
 - *Je regarde :* les cartes d'accès administratives ou de laboratoire (bandeau tricolore, photo/initiale, grade, statut, tampons de validation).
 - *Dans le site :* la **carte de chercheur** à l'entrée du site, avec progression par grades (`Stagiaire` → `Directeur`) et système de tampons obtenus selon les actions réalisées.
 
+| <img src="img/reference/badge_de_chercheur.png" width="260" alt="Référence badge de laboratoire"> |
+| :---: |
+| *Référence visuelle : badge d'identification de laboratoire* |
+
   **4. Mise en page en grille simple**
 - *Je regarde :* une organisation en grille régulière et sobre, sans effets décoratifs, pour rendre la navigation directe.
 - *Dans le site :* le menu en haut, la grille en 2 rangées dans `Collection` (10 photos en haut, 8 en bas avec marges de 4 px) et la grille de vignettes dans `Archive`.
@@ -74,7 +78,7 @@
 Installation d'un ordinateur permettant aux visiteurs de manipuler le site en temps réel (sélection des 18 traces, réglage du dosage, fusion visuelle et écoute du son via des enceintes ou un casque). Autour de l'écran, des maquettes de *tickets de formule* ainsi qu'une synthèse des références et du processus de travail prolongent le dispositif numérique dans l'espace d'exposition — l'impression sur *papier calque* n'ayant finalement pas pu être réalisée, et l'intégration d'une mini-imprimante thermique étant prévue pour le bilan final.
 
 ### Contribution au logiciel
-Conception d'un outil web d'édition participative permettant à chaque utilisateur de combiner des textures photographiques, d'expérimenter des algorithmes de fusion en temps réel et de partager ses paramètres de création (formules JSON) pour que d'autres puissent les prolonger.
+Conception d'un outil web d'édition participative permettant à chaque utilisateur de combiner des textures photographiques, d'expérimenter des algorithmes de fusion en temps réel et de partager ses paramètres de création (formules JSON) pour que d'autres puissent les prolonger. À partir d'une base développée avec l'aide de l'IA, j'ai assuré la mise à jour des données de traces (`data.js`), l'ajustement des variables visuelles, de la grille et des textes (`style.css`, `index.html`), ainsi que le réglage de paramètres clés (`fusion.js`, `son.js`) vérifiés à l'écran et à l'écoute.
 
 ---
 
@@ -100,10 +104,10 @@ Conception d'un outil web d'édition participative permettant à chaque utilisat
 ### 09/12/2026
 - **Ce que j'ai fait :**
   - *Interface et son :* j'ai retiré *2 tons*, *Seuil* et *Pixels* de l'interface du laboratoire pour éviter les doublons avec les filtres N&B/Original et garder des commandes cohérentes avec la notion de trace éphémère. J'ai également remplacé le système sonore par une lecture de l'image fusionnée comme une **partition** : une ligne bleue balaie l'image de gauche à droite en 9 secondes, la hauteur correspond à la note (gamme pentatonique) et la clarté règle le volume.
-  - *Intervention personnelle dans le code :* à partir de la base générée avec l'IA, j'ai ajusté moi-même plusieurs paramètres clés dans `son.js` et `fusion.js` (le seuil de clarté `0.75`, le volume maximal `0.16`, la durée de balayage `SON_DUREE = 9`, l'étirement de la lumière `haut = Math.max(haut, 40)` et le multiplicateur `1.5` en mode *Différence*).
+  - *Intervention personnelle dans le code :* dans `son.js` et `fusion.js`, j'ai identifié et ajusté moi-même plusieurs paramètres clés (seuil de clarté `0.75`, volume maximal `0.16`, durée de balayage `SON_DUREE = 9`, étirement de la lumière `haut = Math.max(haut, 40)` et multiplicateur `1.5` en mode *Différence*) en testant le rendu visuel et sonore.
   - *Édition PNG, test de code et supports d'installation :* j'ai édité des images en PNG (avec transparence sur les zones de texture pour l'impression), passé le test écrit de code et préparé les maquettes de *tickets de formule* ainsi que les synthèses de références et d'étapes pour l'installation.
 - **Problèmes rencontrés :** Avec l'ancien système sonore, les textures sonnaient trop pareil et le lien avec l'image était difficile à justifier ; le passage à une lecture en partition rend la logique plus lisible à l'écran, tout en restant une règle de traduction choisie. Par ailleurs, je n'ai finalement pas pu faire l'impression sur *papier calque* pour l'installation.
-- **Prochaine étape :** Mettre à jour le dépôt GitHub, préparer les derniers éléments et installer le dispositif pour la présentation de demain (11/12).
+- **Prochaine étape :** Mettre à jour le dépôt GitHub, préparer les derniers éléments et installer le dispositif pour la présentation de 11/12.
 - **Captures / liens :**
 
 | <img src="img/screenshot/screenshot_0912_son.png" width="450" alt="Lecture du résultat en partition avec ligne bleue"> | <img src="img/screenshot/screenshot_0912_reglages.png" width="450" alt="Réglages simplifiés sans 2 tons, Seuil et Pixels"> |
@@ -152,6 +156,21 @@ Conception d'un outil web d'édition participative permettant à chaque utilisat
 | <img src="img/texture/texture16_1.jpg" width="170" alt="Texture 16 couleur"> | <img src="img/texture/texture16_2.jpg" width="170" alt="Texture 16 noir et blanc"> | <img src="img/texture/texture17_1.jpg" width="170" alt="Texture 17 couleur"> | <img src="img/texture/texture17_2.jpg" width="170" alt="Texture 17 noir et blanc"> |
 | :---: | :---: | :---: | :---: |
 | *#16 couleur* | *#16 noir et blanc* | *#17 couleur* | *#17 noir et blanc* |
+
+### 04/12/2026
+- **Ce que j'ai fait :**
+  - *Prototype et logique d'archive :* après le bilan du 02/12, j'ai poursuivi l'ajustement du laboratoire et du mur commun (conservation de la *formule* permettant de rejouer une fusion et mise en place de l'effacement progressif de l'image dans le temps).
+  - *Données et ajustements CSS/HTML :* j'ai complété les fiches descriptives des traces dans `data.js` (lieu, geste, durée) et ajusté directement plusieurs variables visuelles, dimensions de grille et textes d'interface dans `style.css` et `index.html`.
+  - *Préparation des textures :* j'ai avancé sur le tri, la normalisation (800×800 px) et les déclinaisons couleur / noir et blanc de nouvelles traces éphémères (#10, #12, #13, #15) pour élargir la collection.
+- **Captures / liens :**
+
+| <img src="img/texture/texture10_1.jpg" width="150" alt="Texture #10 couleur"> | <img src="img/texture/texture10_2.jpg" width="150" alt="Texture #10 noir et blanc"> | <img src="img/texture/texture12_1.jpg" width="150" alt="Texture #12 couleur"> | <img src="img/texture/texture12_2.jpg" width="150" alt="Texture #12 noir et blanc"> |
+| :---: | :---: | :---: | :---: |
+| *#10 couleur* | *#10 N&B* | *#12 couleur* | *#12 N&B* |
+
+| <img src="img/texture/texture13_1.jpg" width="150" alt="Texture #13 couleur"> | <img src="img/texture/texture13_2.jpg" width="150" alt="Texture #13 noir et blanc"> | <img src="img/texture/texture15_1.jpg" width="150" alt="Texture #15 couleur"> | <img src="img/texture/texture15_2.jpg" width="150" alt="Texture #15 noir et blanc"> |
+| :---: | :---: | :---: | :---: |
+| *#13 couleur* | *#13 N&B* | *#15 couleur* | *#15 N&B* |
 
 ### 02/12/2026
 - **Ce que j'ai fait :** Complément et organisation des contenus à publier sur GitHub. Présentation orale de 3 minutes sur *Trace Synthesizer* et prise en compte des retours du professeur sur l'avancement, la documentation, les références et la mise en espace.
