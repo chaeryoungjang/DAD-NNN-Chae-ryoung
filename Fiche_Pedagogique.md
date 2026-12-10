@@ -114,6 +114,8 @@ Conception d'un outil web d'édition participative permettant à chaque utilisat
   <img src="img/screenshot/screenshot_0912_son.png" width="420" alt="Lecture du résultat en partition avec ligne bleue">
   <img src="img/screenshot/screenshot_0912_reglages.png" width="420" alt="Réglages simplifiés sans 2 tons, Seuil et Pixels">
   <img src="img/screenshot/screenshot_0912_png.png" width="600" alt="Préparation des textures en PNG avec transparence">
+</p>
+<p>
   <img src="img/trace_papier1.png" width="300" alt="Planche de textures préparée pour papier calque (1)">
   <img src="img/trace_papier2.png" width="300" alt="Planche de textures préparée pour papier calque (2)">
 </p>
