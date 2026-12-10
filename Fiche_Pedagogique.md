@@ -34,8 +34,6 @@
 - **Thématiques que vous souhaitez explorer :** La trace éphémère comme matière graphique et sonore ; la mémoire numérique, l'effacement et l'édition participative sur le web.
 - **Pourquoi cette thématique vous intéresse-t-elle ? (environ 100 mots) :** Je m'intéresse à la fragilité des traces quotidiennes qui n'existent que par la photographie avant de s'évaporer ou d'être effacées. Plutôt que de considérer le web comme une galerie figée où tout s'accumule indéfiniment, je souhaite l'aborder comme un milieu vivant soumis au temps : un espace d'édition ouverte où les images créées s'estompent, mais où les gestes et réglages des utilisateurs (la formule) se transmettent et se réactivent collectivement.
 
-
-
 #### Outils et techniques
 - **Outils que vous comptez utiliser (logiciels, langages de programmation, etc.) :** HTML/CSS, JavaScript (Canvas API, Web Audio API), Python (script de conversion d'images), GitHub, stockage local (`localStorage`) et base de données légère (Supabase) pour l'archivage des formules.
 - **Techniques spécifiques que vous souhaitez maîtriser ou expérimenter :** Superposition et déformation simples de plusieurs images selon des pourcentages, lecture sonore de l'image fusionnée comme une partition (balayage de gauche à droite sur 9 secondes : axe vertical = hauteur de note sur une gamme pentatonique, clarté = volume), diminution progressive de l'opacité dans le temps (évaporation), et sauvegarde/rechargement des réglages d'une formule.
@@ -47,36 +45,33 @@
   - *Règles et observation :* Sol LeWitt (*Wall Drawings*, à partir de 1968), pour l'idée comme « machine qui fait l'art » et des instructions exécutées par d'autres, en lien avec ma formule rejouable ou modifiable ; Karl Blossfeldt (*Urformen der Kunst*, 1928/1929), pour l'observation rapprochée de petites surfaces (jusqu'à un grossissement de 30×) comme outil d'étude, tout en notant que dans mon projet la cohérence vient surtout des règles de l'outil plutôt que d'une prise de vue uniforme.
   - *Traces et disparition :* Man Ray et Marcel Duchamp, *Élevage de poussière* (1920), pour la captation photographique d'une matière fragile et destinée à être effacée ; Francis Alÿs, *Paradox of Praxis 1* (1997), sur l'enregistrement d'une action qui s'efface avec le temps.
 
-
 - **Références (concept, fonctionnement et mise en page) :**
 
   **1. Sol LeWitt, *Wall Drawings* (art à protocole)** — [MASS MoCA](https://massmoca.org/sol-lewitt/)
-  - *Je regarde :* une œuvre définie par des instructions écrites plutôt que par un objet unique : même si le dessin disparaît, le protocole permet de le refaire.
-  - *Dans le site :* la **formule** de chaque fusion (traces, dosage, mode, paramètres, graine). Dans l'archive, l'image s'évapore avec le temps, mais sa formule reste et peut être rejouée à tout moment (*« Les images s’évaporent, la formule reste »*).
+- *Je regarde :* une œuvre définie par des instructions écrites plutôt que par un objet unique : même si le dessin disparaît, le protocole permet de le refaire.
+- *Dans le site :* la **formule** de chaque fusion (traces, dosage, mode, paramètres, graine). Dans l'archive, l'image s'évapore avec le temps, mais sa formule reste et peut être rejouée à tout moment (*« Les images s’évaporent, la formule reste »*).
 
   **2. Are.na (archive collaborative et filiation)** — [site officiel](https://www.are.na/)
-  - *Je regarde :* une plateforme de collecte simple, sans décoration, où chaque élément est relié à un auteur, une date et des reprises par d'autres utilisateurs.
-  - *Dans le site :* le **mur commun** (`Archive`), où chaque fusion affiche son numéro, son auteur (`par ...`), son âge et son compteur de remix, avec une chaîne de **filiation** (`#1 → #4`) quand on reprend ou complète une fusion existante.
+- *Je regarde :* une plateforme de collecte simple, sans décoration, où chaque élément est relié à un auteur, une date et des reprises par d'autres utilisateurs.
+- *Dans le site :* le **mur commun** (`Archive`), où chaque fusion affiche son numéro, son auteur (`par ...`), son âge et son compteur de remix, avec une chaîne de **filiation** (`#1 → #4`) quand on reprend ou complète une fusion existante.
 
   **3. Carte professionnelle / badge de laboratoire (identité d'agent)**
-  - *Je regarde :* les cartes d'accès administratives ou de laboratoire (bandeau tricolore, photo/initiale, grade, statut, tampons de validation).
-  - *Dans le site :* la **carte de chercheur** à l'entrée du site, avec progression par grades (`Stagiaire` → `Directeur`) et système de tampons obtenus selon les actions réalisées.
+- *Je regarde :* les cartes d'accès administratives ou de laboratoire (bandeau tricolore, photo/initiale, grade, statut, tampons de validation).
+- *Dans le site :* la **carte de chercheur** à l'entrée du site, avec progression par grades (`Stagiaire` → `Directeur`) et système de tampons obtenus selon les actions réalisées.
 
   **4. Mise en page en grille simple**
-  - *Je regarde :* une organisation en grille régulière et sobre, sans effets décoratifs, pour rendre la navigation directe.
-  - *Dans le site :* le menu en haut, la grille en 2 rangées dans `Collection` (10 photos en haut, 8 en bas avec marges de 4 px) et la grille de vignettes dans `Archive`.
+- *Je regarde :* une organisation en grille régulière et sobre, sans effets décoratifs, pour rendre la navigation directe.
+- *Dans le site :* le menu en haut, la grille en 2 rangées dans `Collection` (10 photos en haut, 8 en bas avec marges de 4 px) et la grille de vignettes dans `Archive`.
 
 ---
 
 ## Actions
 
 ### Présentation orale d'un sujet artistique ou design (documentation de recherche)
-// Sujet choisi, membres du groupe, date de passage et lien vers votre présentation :
-
-
+// Présentation du projet *Trace Synthesizer* (3 min au bilan intermédiaire du 02/12/2026 ; présentation finale de 5 min prévue le 11/12/2026).
 
 ### Accrochage de rendu
-Installation d'un ordinateur permettant aux visiteurs de manipuler le site en temps réel (sélection des 18 traces, réglage du dosage, fusion visuelle et écoute du son via des enceintes ou un casque). Autour de l'écran, des échantillons imprimés sur *papier calque* à superposer, des maquettes de *tickets de formule* ainsi qu'une synthèse des références et du processus de travail prolongent le dispositif numérique dans l'espace d'exposition (avec l'intégration d'une mini-imprimante thermique prévue pour le bilan final).
+Installation d'un ordinateur permettant aux visiteurs de manipuler le site en temps réel (sélection des 18 traces, réglage du dosage, fusion visuelle et écoute du son via des enceintes ou un casque). Autour de l'écran, des maquettes de *tickets de formule* ainsi qu'une synthèse des références et du processus de travail prolongent le dispositif numérique dans l'espace d'exposition — l'impression sur *papier calque* n'ayant finalement pas pu être réalisée, et l'intégration d'une mini-imprimante thermique étant prévue pour le bilan final.
 
 ### Contribution au logiciel
 Conception d'un outil web d'édition participative permettant à chaque utilisateur de combiner des textures photographiques, d'expérimenter des algorithmes de fusion en temps réel et de partager ses paramètres de création (formules JSON) pour que d'autres puissent les prolonger.
@@ -88,19 +83,20 @@ Conception d'un outil web d'édition participative permettant à chaque utilisat
 ### Planning de travail
 - **Étape 1 (23/11 - 27/11) :** Collecte photographique de traces éphémères (buée, poussière, traces humides, etc.), normalisation des images, réalisation des croquis d'interface (3 écrans) et premiers tests de prototype.
 - **Étape 2 (30/11 - 04/12) :** Bilan de mi-parcours (01/12), développement des modes de fusion (différence, tissage, mapping), intégration de la synthèse sonore et du système de sauvegarde/rechargement des formules.
-- **Étape 3 (07/12 - 11/12) :** Implémentation de l'effacement progressif dans l'archive, test écrit de code (10/12), impression des affiches issues de l'archive et installation pour l'accrochage final (11/12).
+- **Étape 3 (07/12 - 11/12) :** Implémentation de l'effacement progressif dans l'archive, passage au son en partition, test écrit de code (09/12), préparation des supports d'installation (*tickets de formule*, synthèses) et accrochage final (11/12).
 
 ---
 
 ## Commentaires et questions
-- Quelle forme finale privilégier pour le 11/12 : un poste interactif avec des affiches et des fiches de formules, ou une autre forme ?
-- Modération : les visiteurs ne peuvent pas ajouter de photos (corpus fermé), mais ils écrivent un nom et un titre. Faut-il valider les fusions avant publication, ou limiter la longueur et supprimer a posteriori ?
-- Une base en ligne gratuite (Supabase) est-elle acceptable pour le mur commun ?
+- **Forme finale :** Privilégier pour le 11/12 un poste interactif (ordinateur + son) entouré de supports légers (maquettes de *tickets de formule*, synthèses de références et d'étapes), avant l'ajout d'une impression thermique en direct pour le bilan.
+- **Modération :** Le corpus de 18 traces est fermé ; pour les champs libres (nom du chercheur et titre de fusion), la longueur des caractères est limitée (`maxlength`) et l'effacement progressif régule naturellement l'affichage dans le mur commun.
+- **Partage en ligne :** Le code est prêt pour une base Supabase légère tout en conservant un fonctionnement autonome en local (`localStorage`).
 
 ---
 
 ## Journal de bord
 *Ajoutez une entrée à chaque jour de cours, la plus récente en haut.*
+
 ### 09/12/2026
 - **Ce que j'ai fait :**
   - *Interface et son :* j'ai retiré *2 tons*, *Seuil* et *Pixels* de l'interface du laboratoire pour éviter les doublons avec les filtres N&B/Original et garder des commandes cohérentes avec la notion de trace éphémère. J'ai également remplacé le système sonore par une lecture de l'image fusionnée comme une **partition** : une ligne bleue balaie l'image de gauche à droite en 9 secondes, la hauteur correspond à la note (gamme pentatonique) et la clarté règle le volume.
@@ -108,18 +104,16 @@ Conception d'un outil web d'édition participative permettant à chaque utilisat
   - *Édition PNG, test de code et supports d'installation :* j'ai édité des images en PNG (avec transparence sur les zones de texture pour l'impression), passé le test écrit de code et préparé les maquettes de *tickets de formule* ainsi que les synthèses de références et d'étapes pour l'installation.
 - **Problèmes rencontrés :** Avec l'ancien système sonore, les textures sonnaient trop pareil et le lien avec l'image était difficile à justifier ; le passage à une lecture en partition rend la logique plus lisible à l'écran, tout en restant une règle de traduction choisie. Par ailleurs, je n'ai finalement pas pu faire l'impression sur *papier calque* pour l'installation.
 - **Prochaine étape :** Mettre à jour le dépôt GitHub, préparer les derniers éléments et installer le dispositif pour la présentation de demain (11/12).
-
 - **Captures / liens :**
 <p>
-  <img src="img/screenshot/screenshot_0912_son.png" width="420" alt="Lecture du résultat en partition avec ligne bleue">
-  <img src="img/screenshot/screenshot_0912_reglages.png" width="420" alt="Réglages simplifiés sans 2 tons, Seuil et Pixels">
+  <img src="img/screenshot/screenshot_0912_son.png" width="480" alt="Lecture du résultat en partition avec ligne bleue">
+  <img src="img/screenshot/screenshot_0912_reglages.png" width="480" alt="Réglages simplifiés sans 2 tons, Seuil et Pixels">
   <img src="img/screenshot/screenshot_0912_png.png" width="600" alt="Préparation des textures en PNG avec transparence">
 </p>
 <p>
   <img src="img/trace_papier1.png" width="300" alt="Planche de textures préparée pour papier calque (1)">
   <img src="img/trace_papier2.png" width="300" alt="Planche de textures préparée pour papier calque (2)">
 </p>
-
 
 ### 08/12/2026
 - **Ce que j'ai fait :**
@@ -132,10 +126,9 @@ Conception d'un outil web d'édition participative permettant à chaque utilisat
 <p>
    <img src="img/screenshot/screenshot_0812_1.png" width="400" alt="Retouches d'interface du 08/12/2026"> 
    <img src="img/screenshot/screenshot_0812_2.png" width="400" alt="Retouches d'interface(2) du 08/12/2026"> 
-    <img src="img/screenshot/screenshot_0812_3.png" width="400" alt="Retouches d'interface(3) du 08/12/2026"> 
-    <img src="img/screenshot/screenshot_0812_4.png" width="400" alt="Retouches d'interface(4) du 08/12/2026"> 
+   <img src="img/screenshot/screenshot_0812_3.png" width="400" alt="Retouches d'interface(3) du 08/12/2026"> 
+   <img src="img/screenshot/screenshot_0812_4.png" width="400" alt="Retouches d'interface(4) du 08/12/2026"> 
 </p>
-
 
 ### 07/12/2026
 - **Ce que j'ai fait :**
@@ -144,7 +137,7 @@ Conception d'un outil web d'édition participative permettant à chaque utilisat
   - *Mise en page :* la collection remplit tout l'écran (marges et espaces réduits à 4 px). Je n'ai pas atteint 20 textures, donc j'ai supprimé les cases vides : 10 photos en haut, 8 en bas. Dans l'archive, les images sont plus grandes et remplissent la largeur.
   - *Titre :* j'ai changé la police du titre TRACES pour **BBH Bartle** (Google Fonts, licence libre), plus large et plus affirmée.
 - **Problèmes rencontrés :**
-- **Prochaine étape :** Compléter les fiches des textures (lieu, geste, durée, date) ; mettre à jour le site en ligne (GitHub Pages) avec cette version ; créer la base en ligne (Supabase) pour que le mur commun soit vraiment partagé ; écrire moi-même une petite fonction avant le test écrit du 10/12 ; remplir la présentation orale et les captures du 02/12.
+- **Prochaine étape :** Compléter les fiches des textures (lieu, geste, durée, date) ; mettre à jour le site en ligne (GitHub Pages) avec cette version ; préparer la révision du code avant le test écrit ; structurer les supports de présentation.
 - **Captures / liens :**
 
 | <img src="img/screenshot/screenshot_3.png" width="420" alt="Interface Collection 10 + 8 et titre BBH Bartle"> |
@@ -161,8 +154,6 @@ Conception d'un outil web d'édition participative permettant à chaque utilisat
 - **Prochaine étape :** Ajouter le lien du site en ligne dans la documentation, organiser et distinguer clairement les images sources, les résultats de fusion et les étapes du processus (dans le dossier et la fiche), enrichir les maquettes graphiques et les références visuelles, et structurer le contenu de la présentation orale.
 - **Captures / liens :**
 
-
-
 ### 01/12/2026
 - **Ce que j'ai fait :** Bilan de mi-parcours avec l'enseignant, puis journée consacrée aux références.
   - *Retours :* l'outil fonctionne et les résultats visuels sont intéressants ; la question n'est plus technique mais celle du sens (où est la valeur du projet quand le code est facile à produire avec l'IA, quelle forme finale, qui peut publier, quel vocabulaire, quelles références).
@@ -170,7 +161,7 @@ Conception d'un outil web d'édition participative permettant à chaque utilisat
   - *Références retenues :* **Sol LeWitt** (*Wall Drawings*, à partir de 1968 : l'idée est « une machine qui fait l'art », des instructions exécutées par d'autres, comme ma formule qu'un autre visiteur rejoue ou modifie), **Karl Blossfeldt** (*Urformen der Kunst*, 1928/1929 : gros plans de petites formes jusqu'à 30×, outil d'étude pour des étudiants, comme mon laboratoire qui permet d'explorer des textures en les combinant) et **Man Ray & Marcel Duchamp** (*Élevage de poussière*, 1920 : captation d'une matière fragile destinée à disparaître).
   - *Site :* retrait de la mécanique du souffle, suppression de la limite de trois fusions, mot « formule » dans l'interface.
 - **Problèmes rencontrés :** Écarter certaines pistes a aidé à préciser mon propos : mes prises de vue et retouches varient d'une photo à l'autre (la cohérence vient donc surtout des règles de l'outil, 800×800 px et modes de fusion), et Warburg est centré sur l'agencement des images alors que mon projet porte sur la fusion, l'évaporation et la conservation de la formule. Une image numérique ne s'effaçant pas d'elle-même, j'ai choisi d'en programmer la disparition progressive. Enfin, le code de partage est écrit et testé en local, mais tant que la base en ligne n'est pas créée, le mur commun reste stocké dans le navigateur.
-- **Prochaine étape :** Compléter les fiches des textures (lieu, geste, durée, retouche) ; limiter la longueur des noms et titres et prévoir la suppression d'une fusion (modération) ; mettre l'archive en ligne avec Supabase ; rédiger une déclaration d'intention ; écrire moi-même une petite fonction avant le test écrit du 10/12.
+- **Prochaine étape :** Compléter les fiches des textures (lieu, geste, durée, retouche) ; limiter la longueur des noms et titres et prévoir la suppression d'une fusion (modération) ; mettre l'archive en ligne avec Supabase ; rédiger une déclaration d'intention ; écrire moi-même une petite fonction avant le test écrit.
 - **Captures / liens :**
 
 | <img src="img/reference/SolLewitt.jpg" width="240" alt="Sol LeWitt"> | <img src="img/reference/KarlBlossfeldt.jpg" width="240" alt="Karl Blossfeldt"> | <img src="img/reference/ManRay_MarcelDuchamp.jpg" width="240" alt="Élevage de poussière"> |
@@ -201,9 +192,9 @@ Conception d'un outil web d'édition participative permettant à chaque utilisat
 | :---: | :---: |
 | *Maquette numérique : écran de sélection et panneau d'informations* | *Maquette numérique : interface du laboratoire de fusion* |
 
-| <img src="img/texture_01.jpg" width="180" alt="Texture #01"> | <img src="img/texture_01_color.jpg" width="180" alt="Texture #01 couleur"> | <img src="img/texture_09_nb2.jpg" width="180" alt="Texture #09 N&B"> | <img src="img/texture_09_nb2_color.jpg" width="180" alt="Texture #09 couleur"> |
+| <img src="img/texture/texture1_1.jpg" width="180" alt="Texture #01 couleur"> | <img src="img/texture/texture1_2.jpg" width="180" alt="Texture #01 N&B"> | <img src="img/texture/texture4_1.jpg" width="180" alt="Texture #04 couleur"> | <img src="img/texture/texture4_2.jpg" width="180" alt="Texture #04 N&B"> |
 | :---: | :---: | :---: | :---: |
-| *#01 N&B* | *#01 couleur* | *#09 N&B* | *#09 couleur* |
+| *#01 couleur* | *#01 N&B* | *#04 couleur* | *#04 N&B* |
 
 ### 25/11/2026
 - **Ce que j'ai fait :** Réalisation des premiers croquis (maquettes) de l'interface en 3 étapes (*Sélection des textures*, *Fusion des textures*, *Archives communes*). Analyse des points à améliorer dans le parcours utilisateur (notamment le mode « aveugle » avant la fusion et le dosage des textures) et développement de maquettes numériques détaillées. Début de la collecte photographique de traces éphémères réelles (poussière, gouttes d'eau, auréoles, résidus).
@@ -215,7 +206,7 @@ Conception d'un outil web d'édition participative permettant à chaque utilisat
   <img src="img/carnet/note5.png" width="220" alt="Croquis d'interface">
   <img src="img/photo_originale/texture5.jpg" width="220" alt="Texture 5 Photo originale">
   <img src="img/texture/texture5_1.jpg" width="220" alt="Texture 5 couleur">
-   <img src="img/texture/texture5_2.jpg" width="220" alt="Texture 5 Noir & Blanc">
+  <img src="img/texture/texture5_2.jpg" width="220" alt="Texture 5 Noir & Blanc">
 </p>
 
 ### 24/11/2026
