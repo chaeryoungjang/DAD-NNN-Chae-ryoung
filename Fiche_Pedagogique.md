@@ -34,9 +34,11 @@
 - **Thématiques que vous souhaitez explorer :** La trace éphémère comme matière graphique et sonore ; la mémoire numérique, l'effacement et l'édition participative sur le web.
 - **Pourquoi cette thématique vous intéresse-t-elle ? (environ 100 mots) :** Je m'intéresse à la fragilité des traces quotidiennes qui n'existent que par la photographie avant de s'évaporer ou d'être effacées. Plutôt que de considérer le web comme une galerie figée où tout s'accumule indéfiniment, je souhaite l'aborder comme un milieu vivant soumis au temps : un espace d'édition ouverte où les images créées s'estompent, mais où les gestes et réglages des utilisateurs (la formule) se transmettent et se réactivent collectivement.
 
+
+
 #### Outils et techniques
 - **Outils que vous comptez utiliser (logiciels, langages de programmation, etc.) :** HTML/CSS, JavaScript (Canvas API, Web Audio API), Python (script de conversion d'images), GitHub, stockage local (`localStorage`) et base de données légère (Supabase) pour l'archivage des formules.
-- **Techniques spécifiques que vous souhaitez maîtriser ou expérimenter :** Superposition et déformation simples de plusieurs images selon des pourcentages, variation du son selon la luminosité et la rugosité de l'image, diminution progressive de l'opacité dans le temps (évaporation), et sauvegarde/rechargement des réglages d'une formule.
+- **Techniques spécifiques que vous souhaitez maîtriser ou expérimenter :** Superposition et déformation simples de plusieurs images selon des pourcentages, lecture sonore de l'image fusionnée comme une partition (balayage de gauche à droite sur 9 secondes : axe vertical = hauteur de note sur une gamme pentatonique, clarté = volume), diminution progressive de l'opacité dans le temps (évaporation), et sauvegarde/rechargement des réglages d'une formule.
 
 #### Références artistiques
 - **Argumentaire expliquant la pertinence de votre projet (environ 150 mots) :** Dans la vie réelle, une trace éphémère disparaît avec le temps et ne peut être reproduite à l'identique. Le médium web permet ici d'inventer une mécanique propre : si le résultat visuel s'évapore progressivement dans l'archive commune, le code conserve la mémoire de sa fabrication (la formule). En réactivant la formule d'un autre visiteur, l'utilisateur génère une nouvelle itération qui n'est plus l'original, mais une réinterprétation collective. Ce système répond directement à l'enjeu de l'édition participative : chacun devient co-éditeur d'une matière visuelle et sonore en perpétuelle transformation, reliant l'observation sensible du quotidien à la logique algorithmique du réseau.
@@ -45,6 +47,25 @@
   - *Règles et observation :* Sol LeWitt (*Wall Drawings*, à partir de 1968), pour l'idée comme « machine qui fait l'art » et des instructions exécutées par d'autres, en lien avec ma formule rejouable ou modifiable ; Karl Blossfeldt (*Urformen der Kunst*, 1928/1929), pour l'observation rapprochée de petites surfaces (jusqu'à un grossissement de 30×) comme outil d'étude, tout en notant que dans mon projet la cohérence vient surtout des règles de l'outil plutôt que d'une prise de vue uniforme.
   - *Traces et disparition :* Man Ray et Marcel Duchamp, *Élevage de poussière* (1920), pour la captation photographique d'une matière fragile et destinée à être effacée ; Francis Alÿs, *Paradox of Praxis 1* (1997), sur l'enregistrement d'une action qui s'efface avec le temps.
 
+
+- **Références (concept, fonctionnement et mise en page) :**
+
+  **1. Sol LeWitt, *Wall Drawings* (art à protocole)** — [MASS MoCA](https://massmoca.org/sol-lewitt/)
+  - *Je regarde :* une œuvre définie par des instructions écrites plutôt que par un objet unique : même si le dessin disparaît, le protocole permet de le refaire.
+  - *Dans le site :* la **formule** de chaque fusion (traces, dosage, mode, paramètres, graine). Dans l'archive, l'image s'évapore avec le temps, mais sa formule reste et peut être rejouée à tout moment (*« Les images s’évaporent, la formule reste »*).
+
+  **2. Are.na (archive collaborative et filiation)** — [site officiel](https://www.are.na/)
+  - *Je regarde :* une plateforme de collecte simple, sans décoration, où chaque élément est relié à un auteur, une date et des reprises par d'autres utilisateurs.
+  - *Dans le site :* le **mur commun** (`Archive`), où chaque fusion affiche son numéro, son auteur (`par ...`), son âge et son compteur de remix, avec une chaîne de **filiation** (`#1 → #4`) quand on reprend ou complète une fusion existante.
+
+  **3. Carte professionnelle / badge de laboratoire (identité d'agent)**
+  - *Je regarde :* les cartes d'accès administratives ou de laboratoire (bandeau tricolore, photo/initiale, grade, statut, tampons de validation).
+  - *Dans le site :* la **carte de chercheur** à l'entrée du site, avec progression par grades (`Stagiaire` → `Directeur`) et système de tampons obtenus selon les actions réalisées.
+
+  **4. Mise en page en grille simple**
+  - *Je regarde :* une organisation en grille régulière et sobre, sans effets décoratifs, pour rendre la navigation directe.
+  - *Dans le site :* le menu en haut, la grille en 2 rangées dans `Collection` (10 photos en haut, 8 en bas avec marges de 4 px) et la grille de vignettes dans `Archive`.
+
 ---
 
 ## Actions
@@ -52,8 +73,10 @@
 ### Présentation orale d'un sujet artistique ou design (documentation de recherche)
 // Sujet choisi, membres du groupe, date de passage et lien vers votre présentation :
 
+
+
 ### Accrochage de rendu
-Mise en place d'un ordinateur portable permettant aux visiteurs de manipuler directement le site web en temps réel (sélection des traces, mixage visuel et sonore, archivage). À côté de l'écran, une sélection de résultats générés dans l'archive commune sera imprimée sous forme d'affiches / éditions et accrochée ou posée, accompagnée de leurs formules respectives pour matérialiser le passage du numérique à l'édition papier.
+Installation d'un ordinateur permettant aux visiteurs de manipuler le site en temps réel (sélection des 18 traces, réglage du dosage, fusion visuelle et écoute du son via des enceintes ou un casque). Autour de l'écran, des échantillons imprimés sur *papier calque* à superposer, des maquettes de *tickets de formule* ainsi qu'une synthèse des références et du processus de travail prolongent le dispositif numérique dans l'espace d'exposition (avec l'intégration d'une mini-imprimante thermique prévue pour le bilan final).
 
 ### Contribution au logiciel
 Conception d'un outil web d'édition participative permettant à chaque utilisateur de combiner des textures photographiques, d'expérimenter des algorithmes de fusion en temps réel et de partager ses paramètres de création (formules JSON) pour que d'autres puissent les prolonger.
@@ -78,6 +101,23 @@ Conception d'un outil web d'édition participative permettant à chaque utilisat
 
 ## Journal de bord
 *Ajoutez une entrée à chaque jour de cours, la plus récente en haut.*
+### 09/12/2026
+- **Ce que j'ai fait :**
+  - *Interface et son :* j'ai retiré *2 tons*, *Seuil* et *Pixels* de l'interface du laboratoire pour éviter les doublons avec les filtres N&B/Original et garder des commandes cohérentes avec la notion de trace éphémère. J'ai également remplacé le système sonore par une lecture de l'image fusionnée comme une **partition** : une ligne bleue balaie l'image de gauche à droite en 9 secondes, la hauteur correspond à la note (gamme pentatonique) et la clarté règle le volume.
+  - *Intervention personnelle dans le code :* à partir de la base générée avec l'IA, j'ai ajusté moi-même plusieurs paramètres clés dans `son.js` et `fusion.js` (le seuil de clarté `0.75`, le volume maximal `0.16`, la durée de balayage `SON_DUREE = 9`, l'étirement de la lumière `haut = Math.max(haut, 40)` et le multiplicateur `1.5` en mode *Différence*).
+  - *Édition PNG, test de code et supports d'installation :* j'ai édité des images en PNG (avec transparence sur les zones de texture pour l'impression), passé le test écrit de code et préparé les maquettes de *tickets de formule* ainsi que les synthèses de références et d'étapes pour l'installation.
+- **Problèmes rencontrés :** Avec l'ancien système sonore, les textures sonnaient trop pareil et le lien avec l'image était difficile à justifier ; le passage à une lecture en partition rend la logique plus lisible à l'écran, tout en restant une règle de traduction choisie. Par ailleurs, je n'ai finalement pas pu faire l'impression sur *papier calque* pour l'installation.
+- **Prochaine étape :** Mettre à jour le dépôt GitHub, préparer les derniers éléments et installer le dispositif pour la présentation de demain (11/12).
+
+- **Captures / liens :**
+<p>
+  <img src="img/screenshot/screenshot_0912_son.png" width="380" alt="Lecture du résultat en partition avec ligne bleue">
+  <img src="img/screenshot/screenshot_0912_reglages.png" width="380" alt="Réglages simplifiés sans 2 tons, Seuil et Pixels">
+  <img src="img/screenshot/screenshot_0912_png.png" width="380" alt="Préparation des textures en PNG avec transparence">
+  <img src="img/trace_papier1.png" width="300" alt="Planche de textures préparée pour papier calque (1)">
+  <img src="img/trace_papier2.png" width="300" alt="Planche de textures préparée pour papier calque (2)">
+</p>
+
 
 ### 08/12/2026
 - **Ce que j'ai fait :**
