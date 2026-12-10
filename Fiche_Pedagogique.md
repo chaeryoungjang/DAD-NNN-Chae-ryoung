@@ -127,11 +127,11 @@ Conception d'un outil web d'édition participative permettant à chaque utilisat
 - **Prochaine étape :** Mettre à jour les fichiers en local et régénérer les ressources si besoin ; préparer les images/impressions pour l'installation ; exporter et compiler la documentation (processus de travail, captures et références).
 - **Captures / liens :**
 
-| <img src="img/screenshot/screenshot_0812_1.png" width="380" alt="Retouches d'interface du 08/12/2026 (1)"> | <img src="img/screenshot/screenshot_0812_2.png" width="380" alt="Retouches d'interface du 08/12/2026 (2)"> |
+| <img src="img/screenshot/screenshot_0812_1.png" width="420" alt="Retouches d'interface du 08/12/2026 (1)"> | <img src="img/screenshot/screenshot_0812_2.png" width="420" alt="Retouches d'interface du 08/12/2026 (2)"> |
 | :---: | :---: |
 | *Ajustements d'interface et de mise en page (1)* | *Ajustements d'interface et de mise en page (2)* |
 
-| <img src="img/screenshot/screenshot_0812_3.png" width="380" alt="Retouches d'interface du 08/12/2026 (3)"> | <img src="img/screenshot/screenshot_0812_4.png" width="380" alt="Retouches d'interface du 08/12/2026 (4)"> |
+| <img src="img/screenshot/screenshot_0812_3.png" width="420" alt="Retouches d'interface du 08/12/2026 (3)"> | <img src="img/screenshot/screenshot_0812_4.png" width="420" alt="Retouches d'interface du 08/12/2026 (4)"> |
 | :---: | :---: |
 | *Ajustements d'interface et de mise en page (3)* | *Ajustements d'interface et de mise en page (4)* |
 
@@ -145,7 +145,7 @@ Conception d'un outil web d'édition participative permettant à chaque utilisat
 - **Prochaine étape :** Compléter les fiches des textures (lieu, geste, durée, date) ; mettre à jour le site en ligne (GitHub Pages) avec cette version ; préparer la révision du code avant le test écrit ; structurer les supports de présentation.
 - **Captures / liens :**
 
-| <img src="img/screenshot/screenshot_3.png" width="580" alt="Interface Collection 10 + 8 et titre BBH Bartle"> |
+| <img src="img/screenshot/screenshot_3.png" width="620" alt="Interface Collection 10 + 8 et titre BBH Bartle"> |
 | :---: |
 | *Interface mise à jour : grille 10 + 8 (18 textures) et titre BBH Bartle* |
 
@@ -183,7 +183,7 @@ Conception d'un outil web d'édition participative permettant à chaque utilisat
 - **Prochaine étape :** Compléter les informations des textures dans `data.js` (lieu, geste, durée), photographier les 20 textures, et tester un stockage partagé (Firebase/Supabase) pour que l'archive soit commune.
 - **Captures / liens :**
 
-| <img src="img/screenshot/v5_collection.jpg" width="400" alt="Collection en bandes"> | <img src="img/screenshot/v8_carte.png" width="400" alt="Carte de chercheur"> |
+| <img src="img/screenshot/v5_collection.jpg" width="450" alt="Collection en bandes"> | <img src="img/screenshot/v8_carte.png" width="450" alt="Carte de chercheur"> |
 | :---: | :---: |
 | *Collection : bandes N&B, carré couleur au survol* | *Carte de chercheur : 3 gouttes, grade et tampons* |
 
