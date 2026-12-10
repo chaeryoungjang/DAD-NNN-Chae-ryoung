@@ -106,15 +106,15 @@ Conception d'un outil web d'édition participative permettant à chaque utilisat
 - **Prochaine étape :** Mettre à jour le dépôt GitHub, préparer les derniers éléments et installer le dispositif pour la présentation de demain (11/12).
 - **Captures / liens :**
 
-| <img src="img/screenshot/screenshot_0912_son.png" width="380" alt="Lecture du résultat en partition avec ligne bleue"> | <img src="img/screenshot/screenshot_0912_reglages.png" width="380" alt="Réglages simplifiés sans 2 tons, Seuil et Pixels"> |
+| <img src="img/screenshot/screenshot_0912_son.png" width="450" alt="Lecture du résultat en partition avec ligne bleue"> | <img src="img/screenshot/screenshot_0912_reglages.png" width="450" alt="Réglages simplifiés sans 2 tons, Seuil et Pixels"> |
 | :---: | :---: |
 | *Lecture en partition (ligne bleue sur le résultat)* | *Réglages allégés (sans 2 tons, Seuil et Pixels)* |
 
-| <img src="img/screenshot/screenshot_0912_png.png" width="520" alt="Préparation des textures en PNG avec transparence"> |
+| <img src="img/screenshot/screenshot_0912_png.png" width="600" alt="Préparation des textures en PNG avec transparence"> |
 | :---: |
 | *Édition d'une texture en PNG avec transparence sur Photoshop* |
 
-| <img src="img/trace_papier1.png" width="300" alt="Planche de textures préparée pour papier calque (1)"> | <img src="img/trace_papier2.png" width="300" alt="Planche de textures préparée pour papier calque (2)"> |
+| <img src="img/trace_papier1.png" width="350" alt="Planche de textures préparée pour papier calque (1)"> | <img src="img/trace_papier2.png" width="350" alt="Planche de textures préparée pour papier calque (2)"> |
 | :---: | :---: |
 | *Planche de textures pour papier calque (1)* | *Planche de textures pour papier calque (2)* |
 
@@ -127,11 +127,11 @@ Conception d'un outil web d'édition participative permettant à chaque utilisat
 - **Prochaine étape :** Mettre à jour les fichiers en local et régénérer les ressources si besoin ; préparer les images/impressions pour l'installation ; exporter et compiler la documentation (processus de travail, captures et références).
 - **Captures / liens :**
 
-| <img src="img/screenshot/screenshot_0812_1.png" width="340" alt="Retouches d'interface du 08/12/2026 (1)"> | <img src="img/screenshot/screenshot_0812_2.png" width="340" alt="Retouches d'interface du 08/12/2026 (2)"> |
+| <img src="img/screenshot/screenshot_0812_1.png" width="380" alt="Retouches d'interface du 08/12/2026 (1)"> | <img src="img/screenshot/screenshot_0812_2.png" width="380" alt="Retouches d'interface du 08/12/2026 (2)"> |
 | :---: | :---: |
 | *Ajustements d'interface et de mise en page (1)* | *Ajustements d'interface et de mise en page (2)* |
 
-| <img src="img/screenshot/screenshot_0812_3.png" width="340" alt="Retouches d'interface du 08/12/2026 (3)"> | <img src="img/screenshot/screenshot_0812_4.png" width="340" alt="Retouches d'interface du 08/12/2026 (4)"> |
+| <img src="img/screenshot/screenshot_0812_3.png" width="380" alt="Retouches d'interface du 08/12/2026 (3)"> | <img src="img/screenshot/screenshot_0812_4.png" width="380" alt="Retouches d'interface du 08/12/2026 (4)"> |
 | :---: | :---: |
 | *Ajustements d'interface et de mise en page (3)* | *Ajustements d'interface et de mise en page (4)* |
 
@@ -145,11 +145,11 @@ Conception d'un outil web d'édition participative permettant à chaque utilisat
 - **Prochaine étape :** Compléter les fiches des textures (lieu, geste, durée, date) ; mettre à jour le site en ligne (GitHub Pages) avec cette version ; préparer la révision du code avant le test écrit ; structurer les supports de présentation.
 - **Captures / liens :**
 
-| <img src="img/screenshot/screenshot_3.png" width="420" alt="Interface Collection 10 + 8 et titre BBH Bartle"> |
+| <img src="img/screenshot/screenshot_3.png" width="580" alt="Interface Collection 10 + 8 et titre BBH Bartle"> |
 | :---: |
 | *Interface mise à jour : grille 10 + 8 (18 textures) et titre BBH Bartle* |
 
-| <img src="img/texture/texture16_1.jpg" width="150" alt="Texture 16 couleur"> | <img src="img/texture/texture16_2.jpg" width="150" alt="Texture 16 noir et blanc"> | <img src="img/texture/texture17_1.jpg" width="150" alt="Texture 17 couleur"> | <img src="img/texture/texture17_2.jpg" width="150" alt="Texture 17 noir et blanc"> |
+| <img src="img/texture/texture16_1.jpg" width="170" alt="Texture 16 couleur"> | <img src="img/texture/texture16_2.jpg" width="170" alt="Texture 16 noir et blanc"> | <img src="img/texture/texture17_1.jpg" width="170" alt="Texture 17 couleur"> | <img src="img/texture/texture17_2.jpg" width="170" alt="Texture 17 noir et blanc"> |
 | :---: | :---: | :---: | :---: |
 | *#16 couleur* | *#16 noir et blanc* | *#17 couleur* | *#17 noir et blanc* |
 
@@ -169,7 +169,7 @@ Conception d'un outil web d'édition participative permettant à chaque utilisat
 - **Prochaine étape :** Compléter les fiches des textures (lieu, geste, durée, retouche) ; limiter la longueur des noms et titres et prévoir la suppression d'une fusion (modération) ; mettre l'archive en ligne avec Supabase ; rédiger une déclaration d'intention ; écrire moi-même une petite fonction avant le test écrit.
 - **Captures / liens :**
 
-| <img src="img/reference/SolLewitt.jpg" width="240" alt="Sol LeWitt"> | <img src="img/reference/KarlBlossfeldt.jpg" width="240" alt="Karl Blossfeldt"> | <img src="img/reference/ManRay_MarcelDuchamp.jpg" width="240" alt="Élevage de poussière"> |
+| <img src="img/reference/SolLewitt.jpg" width="300" alt="Sol LeWitt"> | <img src="img/reference/KarlBlossfeldt.jpg" width="300" alt="Karl Blossfeldt"> | <img src="img/reference/ManRay_MarcelDuchamp.jpg" width="300" alt="Élevage de poussière"> |
 | :---: | :---: | :---: |
 | *Sol LeWitt* | *Karl Blossfeldt* | *Man Ray & Marcel Duchamp* |
 
@@ -183,7 +183,7 @@ Conception d'un outil web d'édition participative permettant à chaque utilisat
 - **Prochaine étape :** Compléter les informations des textures dans `data.js` (lieu, geste, durée), photographier les 20 textures, et tester un stockage partagé (Firebase/Supabase) pour que l'archive soit commune.
 - **Captures / liens :**
 
-| <img src="img/screenshot/v5_collection.jpg" width="350" alt="Collection en bandes"> | <img src="img/screenshot/v8_carte.png" width="350" alt="Carte de chercheur"> |
+| <img src="img/screenshot/v5_collection.jpg" width="400" alt="Collection en bandes"> | <img src="img/screenshot/v8_carte.png" width="400" alt="Carte de chercheur"> |
 | :---: | :---: |
 | *Collection : bandes N&B, carré couleur au survol* | *Carte de chercheur : 3 gouttes, grade et tampons* |
 
