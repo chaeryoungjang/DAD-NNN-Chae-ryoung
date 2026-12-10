@@ -105,15 +105,18 @@ Conception d'un outil web d'édition participative permettant à chaque utilisat
 - **Problèmes rencontrés :** Avec l'ancien système sonore, les textures sonnaient trop pareil et le lien avec l'image était difficile à justifier ; le passage à une lecture en partition rend la logique plus lisible à l'écran, tout en restant une règle de traduction choisie. Par ailleurs, je n'ai finalement pas pu faire l'impression sur *papier calque* pour l'installation.
 - **Prochaine étape :** Mettre à jour le dépôt GitHub, préparer les derniers éléments et installer le dispositif pour la présentation de demain (11/12).
 - **Captures / liens :**
-<p>
-  <img src="img/screenshot/screenshot_0912_son.png" width="480" alt="Lecture du résultat en partition avec ligne bleue">
-  <img src="img/screenshot/screenshot_0912_reglages.png" width="480" alt="Réglages simplifiés sans 2 tons, Seuil et Pixels">
-  <img src="img/screenshot/screenshot_0912_png.png" width="600" alt="Préparation des textures en PNG avec transparence">
-</p>
-<p>
-  <img src="img/trace_papier1.png" width="300" alt="Planche de textures préparée pour papier calque (1)">
-  <img src="img/trace_papier2.png" width="300" alt="Planche de textures préparée pour papier calque (2)">
-</p>
+
+| <img src="img/screenshot/screenshot_0912_son.png" width="380" alt="Lecture du résultat en partition avec ligne bleue"> | <img src="img/screenshot/screenshot_0912_reglages.png" width="380" alt="Réglages simplifiés sans 2 tons, Seuil et Pixels"> |
+| :---: | :---: |
+| *Lecture en partition (ligne bleue sur le résultat)* | *Réglages allégés (sans 2 tons, Seuil et Pixels)* |
+
+| <img src="img/screenshot/screenshot_0912_png.png" width="520" alt="Préparation des textures en PNG avec transparence"> |
+| :---: |
+| *Édition d'une texture en PNG avec transparence sur Photoshop* |
+
+| <img src="img/trace_papier1.png" width="300" alt="Planche de textures préparée pour papier calque (1)"> | <img src="img/trace_papier2.png" width="300" alt="Planche de textures préparée pour papier calque (2)"> |
+| :---: | :---: |
+| *Planche de textures pour papier calque (1)* | *Planche de textures pour papier calque (2)* |
 
 ### 08/12/2026
 - **Ce que j'ai fait :**
@@ -123,12 +126,14 @@ Conception d'un outil web d'édition participative permettant à chaque utilisat
 - **Problèmes rencontrés :**
 - **Prochaine étape :** Mettre à jour les fichiers en local et régénérer les ressources si besoin ; préparer les images/impressions pour l'installation ; exporter et compiler la documentation (processus de travail, captures et références).
 - **Captures / liens :**
-<p>
-   <img src="img/screenshot/screenshot_0812_1.png" width="400" alt="Retouches d'interface du 08/12/2026"> 
-   <img src="img/screenshot/screenshot_0812_2.png" width="400" alt="Retouches d'interface(2) du 08/12/2026"> 
-   <img src="img/screenshot/screenshot_0812_3.png" width="400" alt="Retouches d'interface(3) du 08/12/2026"> 
-   <img src="img/screenshot/screenshot_0812_4.png" width="400" alt="Retouches d'interface(4) du 08/12/2026"> 
-</p>
+
+| <img src="img/screenshot/screenshot_0812_1.png" width="340" alt="Retouches d'interface du 08/12/2026 (1)"> | <img src="img/screenshot/screenshot_0812_2.png" width="340" alt="Retouches d'interface du 08/12/2026 (2)"> |
+| :---: | :---: |
+| *Ajustements d'interface et de mise en page (1)* | *Ajustements d'interface et de mise en page (2)* |
+
+| <img src="img/screenshot/screenshot_0812_3.png" width="340" alt="Retouches d'interface du 08/12/2026 (3)"> | <img src="img/screenshot/screenshot_0812_4.png" width="340" alt="Retouches d'interface du 08/12/2026 (4)"> |
+| :---: | :---: |
+| *Ajustements d'interface et de mise en page (3)* | *Ajustements d'interface et de mise en page (4)* |
 
 ### 07/12/2026
 - **Ce que j'ai fait :**
