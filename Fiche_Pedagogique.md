@@ -107,7 +107,7 @@ Conception d'un outil web d'édition participative permettant à chaque utilisat
   - *Intervention personnelle dans le code :* dans `son.js` et `fusion.js`, j'ai identifié et ajusté moi-même plusieurs paramètres clés (seuil de clarté `0.75`, volume maximal `0.16`, durée de balayage `SON_DUREE = 9`, étirement de la lumière `haut = Math.max(haut, 40)` et multiplicateur `1.5` en mode *Différence*) en testant le rendu visuel et sonore.
   - *Édition PNG, test de code et supports d'installation :* j'ai édité des images en PNG (avec transparence sur les zones de texture pour l'impression), passé le test écrit de code et préparé les maquettes de *tickets de formule* ainsi que les synthèses de références et d'étapes pour l'installation.
 - **Problèmes rencontrés :** Avec l'ancien système sonore, les textures sonnaient trop pareil et le lien avec l'image était difficile à justifier ; le passage à une lecture en partition rend la logique plus lisible à l'écran, tout en restant une règle de traduction choisie. Par ailleurs, je n'ai finalement pas pu faire l'impression sur *papier calque* pour l'installation.
-- **Prochaine étape :** Mettre à jour le dépôt GitHub, préparer les derniers éléments et installer le dispositif pour la présentation de 11/12.
+- **Prochaine étape :** Mettre à jour le dépôt GitHub, préparer les derniers éléments et installer le dispositif pour la présentation de demain (11/12).
 - **Captures / liens :**
 
 | <img src="img/screenshot/screenshot_0912_son.png" width="450" alt="Lecture du résultat en partition avec ligne bleue"> | <img src="img/screenshot/screenshot_0912_reglages.png" width="450" alt="Réglages simplifiés sans 2 tons, Seuil et Pixels"> |
