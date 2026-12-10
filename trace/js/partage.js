@@ -5,8 +5,8 @@
 // ============================================================
 
 const PARTAGE = {
-  URL: '',    // ex. 'https://xxxx.supabase.co'
-  CLE: ''     // la clé "anon public" du projet Supabase
+  URL: 'https://salluqfcwydpqvaptgpp.supabase.co',
+  CLE: 'sb_publishable_FFrY2hYaI7vLQ8fu871_ZA_-FNcJILP'
 };
 
 const partage = {
@@ -20,7 +20,7 @@ const partage = {
       method: methode,
       headers: Object.assign({
         'apikey': PARTAGE.CLE,
-        'Authorization': 'Bearer ' + PARTAGE.CLE,
+        ...(PARTAGE.CLE.startsWith('eyJ') ? { 'Authorization': 'Bearer ' + PARTAGE.CLE } : {}),
         'Content-Type': 'application/json'
       }, entetes || {}),
       body: corps ? JSON.stringify(corps) : undefined
