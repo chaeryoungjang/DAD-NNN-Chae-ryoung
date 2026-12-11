@@ -277,13 +277,13 @@ const archive = {
   async semer() {
     if (this.liste.length > 0) return;
     const modeles = [
-      { traces: [2, 4],  poids: [60, 40], mode: 'difference', valeurs: { force: 80, seuil: 0,  pixels: 1, grain: 10 }, couleur: 'nb',       age: 540, auteur: 'M. Laurent' },
-      { traces: [1, 2],  poids: [50, 50], mode: 'tissage',    valeurs: { force: 55, seuil: 0,  pixels: 1, grain: 25 }, couleur: 'nb', age: 300, auteur: 'Labo_02' },
-      { traces: [4, 5], poids: [35, 65], mode: 'mapping',    valeurs: { force: 70, seuil: 0,  pixels: 1, grain: 0 },  couleur: 'nb',       age: 170, auteur: 'K. Tanaka' },
-      { base: 1, traces: [5], poids: [55, 45], mode: 'difference', valeurs: { force: 85, seuil: 0,  pixels: 4, grain: 30 }, couleur: 'nb', age: 80, auteur: 'S. Moreau' },
-      { traces: [5, 2], poids: [70, 30], mode: 'tissage',    valeurs: { force: 80, seuil: 0,  pixels: 1, grain: 5 },  couleur: 'original', age: 25, auteur: 'Labo_04' },
-      { traces: [1, 4],  poids: [20, 80], mode: 'mapping',    valeurs: { force: 90, seuil: 0,  pixels: 8, grain: 15 }, couleur: 'nb', age: 6, auteur: 'C. Vance' },
-      { base: 5, traces: [4], poids: [60, 40], mode: 'tissage', valeurs: { force: 60, seuil: 0, pixels: 1, grain: 10 }, couleur: 'nb',       age: 2, auteur: 'A. Texier' }
+      { traces: [2, 4],  poids: [60, 40], mode: 'difference', valeurs: { force: 80, seuil: 0,  pixels: 1, grain: 10 }, couleur: 'nb',       age: 540, auteur: 'Anonyme' },
+      { traces: [1, 2],  poids: [50, 50], mode: 'tissage',    valeurs: { force: 55, seuil: 0,  pixels: 1, grain: 25 }, couleur: 'nb',       age: 300, auteur: 'Anonyme' },
+      { traces: [4, 5],  poids: [35, 65], mode: 'mapping',    valeurs: { force: 70, seuil: 0,  pixels: 1, grain: 0 },  couleur: 'nb',       age: 170, auteur: 'Anonyme' },
+      { base: 1, traces: [5], poids: [55, 45], mode: 'difference', valeurs: { force: 85, seuil: 0,  pixels: 4, grain: 30 }, couleur: 'nb',       age: 80,  auteur: 'Anonyme' },
+      { traces: [5, 2],  poids: [70, 30], mode: 'tissage',    valeurs: { force: 80, seuil: 0,  pixels: 1, grain: 5 },  couleur: 'original', age: 25,  auteur: 'Anonyme' },
+      { traces: [1, 4],  poids: [20, 80], mode: 'mapping',    valeurs: { force: 90, seuil: 0,  pixels: 8, grain: 15 }, couleur: 'nb',       age: 6,   auteur: 'Anonyme' },
+      { base: 5, traces: [4], poids: [60, 40], mode: 'tissage',    valeurs: { force: 60, seuil: 0,  pixels: 1, grain: 10 }, couleur: 'nb',       age: 2,   auteur: 'Anonyme' }
     ];
     const crees = [];
     for (const m of modeles) {
