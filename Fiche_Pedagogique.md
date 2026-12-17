@@ -101,6 +101,24 @@ Conception d'un outil web d'édition participative permettant à chaque utilisat
 ## Journal de bord
 *Ajoutez une entrée à chaque jour de cours, la plus récente en haut.*
 
+### 11/12/2026 — Présentation finale, installation et retours
+- **Ce que j'ai fait :** Installation du poste interactif avec le son, des maquettes de *tickets de formule* et des synthèses de recherche, puis présentation orale de 5 minutes suivie d'un échange avec l'enseignant et les étudiant·e·s. Le partage en ligne du mur commun via **Supabase** (complété par `localStorage`) est désormais actif.
+- **Retours reçus :**
+  - *Points positifs :* la clarté de la présentation, l'atmosphère de laboratoire créée par l'installation minimale et la logique participative permettant de rejouer et superposer les fusions ont été appréciées.
+  - *Pistes d'amélioration :* mieux mettre en avant mon travail direct (**photographie et choix graphiques**) plutôt que le seul fonctionnement technique ; expliciter ce qui rend certains résultats visuels intéressants ; préciser la différence entre les modes **Tissage** (entrelacement en bandes) et **Mapping** (déformation par la lumière) ; et enrichir le corpus au-delà de 18 images sources.
+- **Prochaine étape (bilan) :** Documenter davantage le processus photographique et les choix typographiques/colorimétriques, sélectionner et commenter 1 à 2 résultats de fusion marquants, élargir la collection de traces et intégrer l'impression thermique en direct des *tickets de formule*.
+
+- **Captures / liens :**
+
+| <img src="img/installation/installation1.jpg" width="700" alt="Vue d'ensemble de l'installation Trace Synthesizer"> |
+| :---: |
+| *Vue d'ensemble de l'installation : poste interactif sur table lumineuse/vitrée et documentation* |
+
+| <img src="img/installation/installation2.jpg" width="400" alt="Écran d'accueil TRACES avec carte de chercheur et casque"> | <img src="img/installation/installation3.jpg" width="400" alt="Maquettes de tickets de formule et planches de textures sur la table"> |
+| :---: | :---: |
+| *Interface d'accueil (carte de chercheur) et casque pour la lecture sonore* | *Détail de la table : maquettes de tickets de formule et échantillons de textures* |
+
+
 ### 09/12/2026
 - **Ce que j'ai fait :**
   - *Interface et son :* j'ai retiré *2 tons*, *Seuil* et *Pixels* de l'interface du laboratoire pour éviter les doublons avec les filtres N&B/Original et garder des commandes cohérentes avec la notion de trace éphémère. J'ai également remplacé le système sonore par une lecture de l'image fusionnée comme une **partition** : une ligne bleue balaie l'image de gauche à droite en 9 secondes, la hauteur correspond à la note (gamme pentatonique) et la clarté règle le volume.
