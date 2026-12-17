@@ -37,6 +37,10 @@
 #### Outils et techniques
 - **Outils que vous comptez utiliser (logiciels, langages de programmation, etc.) :** HTML/CSS, JavaScript (Canvas API, Web Audio API), Python (script de conversion d'images), GitHub, stockage local (`localStorage`) et base de données légère (Supabase) pour l'archivage des formules.
 - **Techniques spécifiques que vous souhaitez maîtriser ou expérimenter :** Superposition et déformation simples de plusieurs images selon des pourcentages, lecture sonore de l'image fusionnée comme une partition (balayage de gauche à droite sur 9 secondes : axe vertical = hauteur de note sur une gamme pentatonique, clarté = volume), diminution progressive de l'opacité dans le temps (évaporation), et sauvegarde/rechargement des réglages d'une formule.
+- **Différence entre les trois modes de fusion :**
+  - **Différence :** met en valeur les écarts de luminosité entre les pixels des deux images pour accentuer les contrastes et les contours.
+  - **Tissage :** entrelace les images en bandes ondulées alternées, comme une trame textile.
+  - **Mapping :** utilise la luminosité d'une première image comme coordonnées pour déplacer et déformer les formes des autres.
 
 #### Références artistiques
 - **Argumentaire expliquant la pertinence de votre projet (environ 150 mots) :** Dans la vie réelle, une trace éphémère disparaît avec le temps et ne peut être reproduite à l'identique. Le médium web permet ici d'inventer une mécanique propre : si le résultat visuel s'évapore progressivement dans l'archive commune, le code conserve la mémoire de sa fabrication (la formule). En réactivant la formule d'un autre visiteur, l'utilisateur génère une nouvelle itération qui n'est plus l'original, mais une réinterprétation collective. Ce système répond directement à l'enjeu de l'édition participative : chacun devient co-éditeur d'une matière visuelle et sonore en perpétuelle transformation, reliant l'observation sensible du quotidien à la logique algorithmique du réseau.
@@ -44,6 +48,11 @@
 - **Références artistiques qui inspirent votre travail (livres, artistes, œuvres, etc.) :** 
   - *Règles et observation :* Sol LeWitt (*Wall Drawings*, à partir de 1968), pour l'idée comme « machine qui fait l'art » et des instructions exécutées par d'autres, en lien avec ma formule rejouable ou modifiable ; Karl Blossfeldt (*Urformen der Kunst*, 1928/1929), pour l'observation rapprochée de petites surfaces (jusqu'à un grossissement de 30×) comme outil d'étude, tout en notant que dans mon projet la cohérence vient surtout des règles de l'outil plutôt que d'une prise de vue uniforme.
   - *Traces et disparition :* Man Ray et Marcel Duchamp, *Élevage de poussière* (1920), pour la captation photographique d'une matière fragile et destinée à être effacée ; Francis Alÿs, *Paradox of Praxis 1* (1997), sur l'enregistrement d'une action qui s'efface avec le temps.
+  
+
+  #### Démarche photographique et choix graphiques
+- **Photographies originales (travail manuel) :** Les 18 textures ne sont pas générées par IA, mais photographiées directement au quotidien (buée, poussière, gouttes d'eau, auréoles, résidus). Chaque prise de vue a ensuite été triée, recadrée en carré (`800×800 px`) et déclinée manuellement en couleur et en noir et blanc afin de créer une base cohérente.
+- **Choix graphiques et identité de laboratoire :** La mise en page s'inspire d'une grille sobre et d'un univers de laboratoire (badge de chercheur, tickets de formule), sans effets décoratifs superflus, afin de laisser toute la place à la matière des traces. La palette est volontairement réduite à quatre couleurs (`#0E36D6`, `#999B9C`, `#1A191E`, `#F7FBFB`) : le bleu sert uniquement à signaler les éléments actifs et la lecture sonore, tandis que la typographie **BBH Bartle** a été choisie pour donner au titre `TRACES` une présence plus large et affirmée en contraste avec les images en grille.
 
 - **Références (concept, fonctionnement et mise en page) :**
 
@@ -94,7 +103,7 @@ Conception d'un outil web d'édition participative permettant à chaque utilisat
 ## Commentaires et questions
 - **Forme finale :** Privilégier pour le 11/12 un poste interactif (ordinateur + son) entouré de supports légers (maquettes de *tickets de formule*, synthèses de références et d'étapes), avant l'ajout d'une impression thermique en direct pour le bilan.
 - **Modération :** Le corpus de 18 traces est fermé ; pour les champs libres (nom du chercheur et titre de fusion), la longueur des caractères est limitée (`maxlength`) et l'effacement progressif régule naturellement l'affichage dans le mur commun.
-- **Partage en ligne :** Le code est prêt pour une base Supabase légère tout en conservant un fonctionnement autonome en local (`localStorage`).
+- **Partage en ligne :** Le partage en ligne du mur commun est actif via **Supabase**, tout en conservant une sauvegarde locale (`localStorage`).
 
 ---
 
@@ -110,7 +119,7 @@ Conception d'un outil web d'édition participative permettant à chaque utilisat
 
 - **Captures / liens :**
 
-| <img src="img/installation/installation1.jpg" width="700" alt="Vue d'ensemble de l'installation Trace Synthesizer"> |
+| <img src="img/installation/installation1.jpg" width="800" alt="Vue d'ensemble de l'installation Trace Synthesizer"> |
 | :---: |
 | *Vue d'ensemble de l'installation : poste interactif sur table lumineuse/vitrée et documentation* |
 
