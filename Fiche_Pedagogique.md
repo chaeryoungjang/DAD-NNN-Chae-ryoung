@@ -87,7 +87,7 @@
 Installation d'un ordinateur permettant aux visiteurs de manipuler le site en temps réel (sélection des 18 traces, réglage du dosage, fusion visuelle et écoute du son via des enceintes ou un casque). Autour de l'écran, des maquettes de *tickets de formule* ainsi qu'une synthèse des références et du processus de travail prolongent le dispositif numérique dans l'espace d'exposition — l'impression sur *papier calque* n'ayant finalement pas pu être réalisée, et l'intégration d'une mini-imprimante thermique étant prévue pour le bilan final.
 | <img src="img/installation/installation4.jpg" width="520" alt="Plan de mise en espace (croquis d'installation)"> |
 | :---: |
-| *Plan de mise en espace : croquis d'intention (poste interactif, son, échantillons de textures, documentation et mini-imprimante thermique prévue pour le bilan)* |
+| *Plan de mise en espace : croquis d'intention (écran, haut-parleurs, échantillons de textures, documentation et mini-imprimante prévue pour le bilan)* |
 
 ### Contribution au logiciel
 Conception d'un outil web d'édition participative permettant à chaque utilisateur de combiner des textures photographiques, d'expérimenter des algorithmes de fusion en temps réel et de partager ses paramètres de création (formules JSON) pour que d'autres puissent les prolonger. À partir d'une base développée avec l'aide de l'IA, j'ai assuré la mise à jour des données de traces (`data.js`), l'ajustement des variables visuelles, de la grille et des textes (`style.css`, `index.html`), ainsi que le réglage de paramètres clés (`fusion.js`, `son.js`) vérifiés à l'écran et à l'écoute.
