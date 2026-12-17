@@ -1,6 +1,6 @@
 # DAD-NNN-Chae-ryoung
 
-# DAD-NNN — Chae-ryoung JANG
+[# DAD-NNN — Chae-ryoung JANG](https://chaeryoungjang.github.io/DAD-NNN-Chae-ryoung/trace/)
 
 ## Trace Synthesizer
 
