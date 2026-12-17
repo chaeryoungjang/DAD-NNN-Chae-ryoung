@@ -19,8 +19,3 @@
 - **[`Journal_de_bord.md`](Journal_de_bord.md)** : suivi chronologique complet du 23/11/2026 au 11/12/2026, avec captures d'écran, recherches et photos de l'installation finale.
 - **`trace/`** : code source du site web (`index.html`, `style.css`, scripts JavaScript et textures).
 
----
-
-## Auteur
-- **Nom :** JANG Chae-ryoung (3ème année Design et Arts Numériques — DAD)
-- **Cours :** Nouvelles Narrations Numériques (NNN)
