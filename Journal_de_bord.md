@@ -1,9 +1,4 @@
 
-
-https://github.com/user-attachments/assets/dd34bbd2-2688-4d78-9e06-36c3dccb2a78
-
-
-
 ## Journal de bord
 *Ajoutez une entrée à chaque jour de cours, la plus récente en haut.*
 
