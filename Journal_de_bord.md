@@ -18,6 +18,12 @@
 | :---: | :---: |
 | *Interface d'accueil (carte de chercheur) et casque pour la lecture sonore* | *Détail de la table : maquettes de tickets de formule et échantillons de textures* |
 
+| <video src="img/installation/installation_video.mp4" controls width="600"></video> |
+| :---: |
+| *Vidéo de l'installation finale (poste interactif, casque, tickets de formule et échantillons de textures)* |
+> - 🎥 [Voir la vidéo de l'installation](img/installation/installation_video.mp4)
+>
+
 
 ### 09/12/2026
 - **Ce que j'ai fait :**
